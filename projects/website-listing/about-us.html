@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Editorial Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-primary": "#8596ff",
+                        "error-container": "#f74b6d",
+                        "on-primary": "#f3f1ff",
+                        "on-surface": "#212f42",
+                        "secondary-container": "#cbceff",
+                        "on-primary-fixed-variant": "#001b86",
+                        "error": "#b41340",
+                        "secondary-dim": "#3d469f",
+                        "on-surface-variant": "#4e5c71",
+                        "tertiary": "#963777",
+                        "error-dim": "#a70138",
+                        "surface-tint": "#4052b6",
+                        "tertiary-container": "#fe8ed3",
+                        "surface-dim": "#bfd6f9",
+                        "inverse-on-surface": "#8f9eb4",
+                        "on-tertiary": "#ffeef4",
+                        "outline": "#6a788d",
+                        "surface": "#f4f6ff",
+                        "surface-container-high": "#d3e4ff",
+                        "secondary-fixed": "#cbceff",
+                        "on-tertiary-fixed": "#3a002b",
+                        "primary-fixed-dim": "#7a8cf3",
+                        "on-secondary": "#f3f1ff",
+                        "on-tertiary-container": "#63054b",
+                        "tertiary-dim": "#872b6a",
+                        "surface-bright": "#f4f6ff",
+                        "on-primary-fixed": "#000000",
+                        "primary": "#4052b6",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#8899ff",
+                        "on-secondary-fixed-variant": "#3e47a0",
+                        "background": "#f4f6ff",
+                        "on-error-container": "#510017",
+                        "primary-container": "#8899ff",
+                        "primary-dim": "#3346a9",
+                        "tertiary-fixed": "#fe8ed3",
+                        "secondary-fixed-dim": "#babfff",
+                        "surface-container": "#dce9ff",
+                        "on-error": "#ffefef",
+                        "secondary": "#4953ac",
+                        "on-secondary-container": "#343d96",
+                        "surface-container-low": "#eaf1ff",
+                        "on-tertiary-fixed-variant": "#6e1355",
+                        "on-primary-container": "#00156e",
+                        "on-secondary-fixed": "#1f2882",
+                        "outline-variant": "#a0aec5",
+                        "inverse-surface": "#010f20",
+                        "on-background": "#212f42",
+                        "tertiary-fixed-dim": "#ee81c5",
+                        "surface-variant": "#c9deff",
+                        "surface-container-highest": "#c9deff"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-editorial-gradient {
+            background: linear-gradient(135deg, #4052b6 0%, #3346a9 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-editorial-gradient {
+            background: linear-gradient(135deg, #4052b6 0%, #3346a9 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant antialiased">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] h-20">
+<div class="flex justify-between items-center px-8 h-full w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-slate-900 tracking-tighter font-headline">
+                Editorial Intelligence
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Resources</a>
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600" href="#">Company</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-slate-600 p-2 hover:bg-surface-container rounded-full transition-colors">search</button>
+<button class="hidden sm:block text-slate-600 font-medium hover:text-indigo-600 px-4 py-2">Login</button>
+<button class="bg-editorial-gradient text-on-primary px-6 py-2.5 rounded-lg font-semibold shadow-lg shadow-primary/20 hover:scale-[0.98] transition-transform">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface py-24 md:py-32">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container text-xs font-bold tracking-widest uppercase mb-6">Our Story</span>
+<h1 class="text-5xl md:text-7xl font-extrabold font-headline text-on-surface tracking-tighter leading-tight mb-8">
+                        Crafting the future of <span class="text-editorial-gradient">Editorial Clarity.</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-xl mb-10">
+                        Editorial Intelligence was born from a simple observation: the world is drowning in noise, but starving for insight. We build the tools that help modern teams curate meaning from the chaos.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<div class="flex items-center gap-3 bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-3xl">auto_awesome</span>
+<div>
+<p class="text-on-surface font-bold text-sm">Founded</p>
+<p class="text-xs text-on-surface-variant">2021 in San Francisco</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant/10">
+<span class="material-symbols-outlined text-tertiary text-3xl">public</span>
+<div>
+<p class="text-on-surface font-bold text-sm">Global Reach</p>
+<p class="text-xs text-on-surface-variant">40+ Countries Served</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-surface-container rounded-[2rem] overflow-hidden rotate-3 shadow-2xl relative z-0">
+<img class="w-full h-full object-cover opacity-90" data-alt="Modern office interior with team collaborating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMIVtdYve7Rb_RVy1DwmuWZMmhrKX2RcgAqi41eBpDklwHwAaSRoRELqu7pwLekSlw5Fe-YS8vZ1GP-eTp3Vaw40vzTWio79qnzlSOPPiWDp7wSfXJO06ld_N3APZBJecHIj6glYxWJwzWr7B2r70nXZAL5TKu7ZH5MRa5VbPQmwNCS5Y6Mys370eoOG5di7ngIHzP9k-zvRVxBQQkbUlUviORCzXXDNBEi4Uz6f7YlvWlN90gV6YlAPzNnbV0aQb0z5a5Q1PX_vc"/>
+</div>
+<div class="absolute -bottom-6 -left-6 aspect-video w-64 bg-surface-container-lowest rounded-2xl shadow-xl p-6 z-20 -rotate-3 border border-outline-variant/10">
+<p class="text-tertiary font-bold font-headline text-xl mb-2">99.9%</p>
+<p class="text-xs text-on-surface-variant leading-tight">Insight accuracy achieved across our predictive models in Q4.</p>
+</div>
+</div>
+</div>
+<!-- Decorative Background Element -->
+<div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] pointer-events-none"></div>
+</section>
+<!-- Vision/Values: Modern Icon Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-20 max-w-2xl">
+<h2 class="text-3xl md:text-5xl font-extrabold font-headline text-on-surface mb-6">Our Core Principles</h2>
+<p class="text-on-surface-variant text-lg">We don't just build software; we follow a philosophy that dictates every pixel and line of code we ship.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Value 1 -->
+<div class="group bg-surface-container-lowest p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-16 h-16 rounded-2xl bg-primary-container/30 flex items-center justify-center mb-8 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-3xl">verified</span>
+</div>
+<h3 class="text-xl font-bold text-on-surface mb-4">Radical Integrity</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Truth is our primary metric. We prioritize data accuracy and ethical transparency above all growth hacks.</p>
+</div>
+<!-- Value 2 -->
+<div class="group bg-surface-container-lowest p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-16 h-16 rounded-2xl bg-secondary-container/30 flex items-center justify-center mb-8 group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-on-secondary text-3xl">design_services</span>
+</div>
+<h3 class="text-xl font-bold text-on-surface mb-4">Editorial Intent</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Every feature must serve a clear purpose. We believe in the beauty of utility and the power of focused design.</p>
+</div>
+<!-- Value 3 -->
+<div class="group bg-surface-container-lowest p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-16 h-16 rounded-2xl bg-tertiary-container/30 flex items-center justify-center mb-8 group-hover:bg-tertiary transition-colors">
+<span class="material-symbols-outlined text-tertiary group-hover:text-on-tertiary text-3xl">groups</span>
+</div>
+<h3 class="text-xl font-bold text-on-surface mb-4">Collective Intelligence</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">We harness the power of both human intuition and machine precision to create something greater than either alone.</p>
+</div>
+<!-- Value 4 -->
+<div class="group bg-surface-container-lowest p-10 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300">
+<div class="w-16 h-16 rounded-2xl bg-surface-variant/30 flex items-center justify-center mb-8 group-hover:bg-inverse-surface transition-colors">
+<span class="material-symbols-outlined text-on-surface group-hover:text-surface text-3xl">rocket_launch</span>
+</div>
+<h3 class="text-xl font-bold text-on-surface mb-4">Future Velocity</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">We move fast, but we move with direction. Our goal is to build tools that are relevant for the next century, not just next quarter.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Team Section: Elegant Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-extrabold font-headline text-on-surface mb-4 tracking-tight">The Curators</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Meet the team of linguists, designers, and engineers building the world's first editorial operating system.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-16">
+<!-- Member 1 -->
+<div class="text-center">
+<div class="aspect-[4/5] rounded-[2.5rem] overflow-hidden mb-6 bg-surface-container-high group relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of CEO Sarah Chen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcMg8dYEQ7pyCZUINwYqd1oHTUw8wfLFF1CA0HRdYefFuIFIHT4U8-1cgQGyLLZx5OKhxrBA5gWsNImSJgc0pi9oLif0jf64E_RTc9tijB7ym_fx45AcRsAPVEWnRfkzD882yZKXBPvC3h_NQBfmvATrLLIZzOI6yKxwudqWimlL6RSrt_DGv-_XQ8TnoTf8k58dAGUFXkEh6M7OUG02zpDRaLF3owDFRXh5M_OllY5TyFDkeSOEvi8s2zof3lTTA8jC9YeO6F1DU"/>
+</div>
+<h4 class="text-xl font-bold text-on-surface font-headline">Sarah Chen</h4>
+<p class="text-primary font-semibold text-xs tracking-widest uppercase mt-1">Chief Executive Officer</p>
+</div>
+<!-- Member 2 -->
+<div class="text-center">
+<div class="aspect-[4/5] rounded-[2.5rem] overflow-hidden mb-6 bg-surface-container-high group relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of CTO Marcus Thorne" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzzusnKwKul1MGHz87Wh_swjctVPzFKk651g91pPci1KWb2fQC18xXMm6kVsvybEnHHqYqaoFwI97Bs-XaIgsuJskI3fRT84aabMAtUcA-N78PRvII7CXMCHfFyklCaRudPV2dHE1uU1-gKQjM6-b1FibG1zZ8lAYL5cLR6yfHTqnbcNriqkcCIIlOxv8LMs_JXZArk5JHplOQ3oSmYDokjtk8Ng3a0TG0m1yt4ZXaiBwlylgBtpmUaV6gQD6W1JCyztULDItZ2VA"/>
+</div>
+<h4 class="text-xl font-bold text-on-surface font-headline">Marcus Thorne</h4>
+<p class="text-primary font-semibold text-xs tracking-widest uppercase mt-1">Chief Technology Officer</p>
+</div>
+<!-- Member 3 -->
+<div class="text-center">
+<div class="aspect-[4/5] rounded-[2.5rem] overflow-hidden mb-6 bg-surface-container-high group relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of Head of Design Elena Rodriguez" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCoW0oYN4q9mRvtt3faOmVVWMXwRMOW_ELXcizJp0amc8OZeHygxwXttCnaxGKlIxQxMXgo4M4ZgL4bcBIIHGSpcHNiP00sSFg_tU64uymzH28iLGHDKdlLiPAV0irPaG8ZIChRLgvEtwFMVOUdUCxbWE_yq33wZxhNQDorSRsr9BjaPZGQbOjBWzzYBeY7aFmFaJb_XabTM1B8zPe2ZBPJcqxuJ3imt80qoJ3RxD2wgMai8cOlb9e5a9mPebEt-8-ISLHN6mcI24"/>
+</div>
+<h4 class="text-xl font-bold text-on-surface font-headline">Elena Rodriguez</h4>
+<p class="text-primary font-semibold text-xs tracking-widest uppercase mt-1">Head of Design</p>
+</div>
+<!-- Member 4 -->
+<div class="text-center">
+<div class="aspect-[4/5] rounded-[2.5rem] overflow-hidden mb-6 bg-surface-container-high group relative">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of Head of Content David Kim" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrUKn2qyhSCMv4WnvjGIuZHFIEzXec2UobQ0EaH5shtTwsjN_UdtIjji7Vz-kMWexqdFV03IvmAPiyaFYLZaCxTy8UTgqVKfeXKecuvt36-PnyIZMPT-93KPSdqc-hulQJ-wzAlcoKYp35XRyx2uNIW6lsqcm8Ulcoq_euhUSLlWzv5Sa50zIBxcI_V5Yvb8vxO7g6M_1gr622UJLjOcM1EWS81H8_XShaWDIKCv_8l7IoiVGx9U8T87GiKZux8ImKh6B0hrXXOjM"/>
+</div>
+<h4 class="text-xl font-bold text-on-surface font-headline">David Kim</h4>
+<p class="text-primary font-semibold text-xs tracking-widest uppercase mt-1">Head of Content Strategy</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline/Milestones: Perspective Insight Style -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-4xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-extrabold font-headline text-on-surface">Our Journey</h2>
+</div>
+<div class="space-y-12">
+<!-- Milestone 1 -->
+<div class="flex gap-8 group">
+<div class="flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-primary ring-4 ring-primary/10"></div>
+<div class="w-0.5 flex-grow bg-outline-variant/30 mt-4 group-last:hidden"></div>
+</div>
+<div class="pb-12 border-l-2 border-tertiary pl-8">
+<span class="text-xs font-bold text-tertiary bg-tertiary-container/20 px-3 py-1 rounded-full mb-3 inline-block">2021</span>
+<h4 class="text-xl font-bold text-on-surface mb-2">The Seed of an Idea</h4>
+<p class="text-on-surface-variant leading-relaxed">Editorial Intelligence launches in beta with a small team of 5, focused on solving the semantic gap in content automation.</p>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="flex gap-8 group">
+<div class="flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-primary ring-4 ring-primary/10"></div>
+<div class="w-0.5 flex-grow bg-outline-variant/30 mt-4 group-last:hidden"></div>
+</div>
+<div class="pb-12 border-l-2 border-tertiary pl-8">
+<span class="text-xs font-bold text-tertiary bg-tertiary-container/20 px-3 py-1 rounded-full mb-3 inline-block">2022</span>
+<h4 class="text-xl font-bold text-on-surface mb-2">Series A and Scaling</h4>
+<p class="text-on-surface-variant leading-relaxed">Secured $12M in funding to scale our predictive engine. Welcomed our 1,000th corporate client.</p>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="flex gap-8 group">
+<div class="flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-primary ring-4 ring-primary/10"></div>
+<div class="w-0.5 flex-grow bg-outline-variant/30 mt-4 group-last:hidden"></div>
+</div>
+<div class="pb-12 border-l-2 border-tertiary pl-8">
+<span class="text-xs font-bold text-tertiary bg-tertiary-container/20 px-3 py-1 rounded-full mb-3 inline-block">2023</span>
+<h4 class="text-xl font-bold text-on-surface mb-2">Global Expansion</h4>
+<p class="text-on-surface-variant leading-relaxed">Opened offices in London and Tokyo. Launched 'Insight OS', our flagship enterprise platform.</p>
+</div>
+</div>
+<!-- Milestone 4 -->
+<div class="flex gap-8 group">
+<div class="flex flex-col items-center">
+<div class="w-4 h-4 rounded-full bg-primary ring-4 ring-primary/10"></div>
+<div class="w-0.5 flex-grow bg-outline-variant/30 mt-4 group-last:hidden"></div>
+</div>
+<div class="pb-4 border-l-2 border-tertiary pl-8">
+<span class="text-xs font-bold text-tertiary bg-tertiary-container/20 px-3 py-1 rounded-full mb-3 inline-block">Today</span>
+<h4 class="text-xl font-bold text-on-surface mb-2">Defining the Standard</h4>
+<p class="text-on-surface-variant leading-relaxed">Processing over 1 billion semantic nodes daily for the world's leading media and technology firms.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto rounded-[3rem] bg-inverse-surface p-12 md:p-24 relative overflow-hidden text-center">
+<div class="relative z-10">
+<h2 class="text-4xl md:text-6xl font-extrabold font-headline text-white mb-8 leading-tight">Join the next chapter of <br/> intelligence.</h2>
+<p class="text-inverse-on-surface text-lg md:text-xl max-w-2xl mx-auto mb-12">We’re looking for brilliant minds to help us redefine how the world understands information. Are you in?</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<a class="bg-editorial-gradient text-white px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition-transform shadow-2xl shadow-primary/40" href="#">View Careers</a>
+<a class="bg-white/10 backdrop-blur-md text-white px-10 py-5 rounded-2xl font-bold text-lg hover:bg-white/20 transition-colors border border-white/10" href="#">Get in Touch</a>
+</div>
+</div>
+<!-- Abstract Texture -->
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary rounded-full blur-[150px] -translate-y-1/2 translate-x-1/4"></div>
+<div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-tertiary rounded-full blur-[150px] translate-y-1/2 -translate-x-1/4"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-slate-100">
+<div class="max-w-7xl mx-auto py-16 px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-1">
+<div class="text-2xl font-black text-slate-900 tracking-tighter font-headline mb-6">Editorial Intelligence</div>
+<p class="text-sm text-slate-500 leading-relaxed">Providing high-end editorial tools for teams that value clarity and precision in their data-driven world.</p>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Product</h5>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Solutions</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Pricing</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Platform</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">API</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Company</h5>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="text-indigo-600 font-semibold" href="#">About Us</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Press</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Support</h5>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-slate-400">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex space-x-6">
+<a class="text-slate-400 hover:text-indigo-600 transition-colors" href="#"><span class="material-symbols-outlined">brand_family</span></a>
+<a class="text-slate-400 hover:text-indigo-600 transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-slate-400 hover:text-indigo-600 transition-colors" href="#"><span class="material-symbols-outlined">link</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

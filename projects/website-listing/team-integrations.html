@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Team &amp; Integrations | Editorial Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6ff;
+        }
+        .headline-font {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="text-on-surface antialiased">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-slate-50 flex flex-col p-6 space-y-8 no-line font-['Plus_Jakarta_Sans'] text-sm font-semibold">
+<div class="flex items-center space-x-3 mb-4">
+<div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined" data-icon="token">token</span>
+</div>
+<div>
+<h1 class="text-lg font-bold text-slate-900 tracking-tight">Editorial Intelligence</h1>
+<p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold">Premium SaaS</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center px-4 py-3 text-slate-500 hover:bg-slate-200/50 hover:translate-x-1 transition-all duration-200 rounded-xl group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-primary" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-500 hover:bg-slate-200/50 hover:translate-x-1 transition-all duration-200 rounded-xl group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-primary" data-icon="insights">insights</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center px-4 py-3 bg-white text-indigo-600 shadow-sm rounded-xl translate-x-1 transition-all duration-200" href="#">
+<span class="material-symbols-outlined mr-3 text-indigo-600" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>Team</span>
+</a>
+<a class="flex items-center px-4 py-3 text-slate-500 hover:bg-slate-200/50 hover:translate-x-1 transition-all duration-200 rounded-xl group" href="#">
+<span class="material-symbols-outlined mr-3 text-slate-400 group-hover:text-primary" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="pt-6 border-t border-slate-200/50">
+<div class="bg-primary-container/30 p-4 rounded-2xl mb-6">
+<p class="text-on-primary-container text-xs font-bold mb-2">Workspace Usage</p>
+<div class="w-full bg-white/50 h-1.5 rounded-full mb-2">
+<div class="bg-primary h-1.5 rounded-full w-[85%]"></div>
+</div>
+<button class="w-full py-2 bg-primary text-white rounded-lg text-xs font-bold shadow-md shadow-primary/20 hover:scale-105 transition-transform">Upgrade Pro</button>
+</div>
+<div class="space-y-1">
+<a class="flex items-center px-4 py-2 text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="help">help</span>
+<span>Help Center</span>
+</a>
+<a class="flex items-center px-4 py-2 text-error-dim hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined mr-3 text-sm" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen p-10 bg-surface">
+<!-- Header Section -->
+<header class="flex justify-between items-end mb-12">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-extrabold headline-font text-on-surface tracking-tighter mb-2">Team &amp; Collaboration</h2>
+<p class="text-on-surface-variant font-medium">Manage your workspace members and connect the tools your editorial team relies on daily.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-3 bg-surface-container-lowest text-primary border border-primary/10 rounded-xl font-bold text-sm shadow-sm hover:bg-white transition-all">
+                    View Logs
+                </button>
+<button class="px-6 py-3 bg-gradient-to-br from-primary to-primary-dim text-white rounded-xl font-bold text-sm shadow-lg shadow-primary/20 flex items-center gap-2 hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="person_add">person_add</span>
+                    Invite New Member
+                </button>
+</div>
+</header>
+<!-- Bento Layout for Content -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Team Section: Left Large Column -->
+<section class="col-span-12 lg:col-span-8 space-y-8">
+<div class="bg-surface-container-lowest rounded-3xl p-8 shadow-[0_8px_32px_0_rgba(33,47,66,0.04)]">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold headline-font text-on-surface">Active Members</h3>
+<div class="relative">
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-xl text-sm focus:ring-2 focus:ring-primary/20 w-64" placeholder="Search members..." type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-slate-400 text-sm" data-icon="search">search</span>
+</div>
+</div>
+<div class="overflow-hidden">
+<table class="w-full text-left">
+<thead>
+<tr class="text-on-surface-variant text-xs font-bold uppercase tracking-widest border-b border-surface-container">
+<th class="pb-4 font-bold">User</th>
+<th class="pb-4 font-bold">Role</th>
+<th class="pb-4 font-bold">Status</th>
+<th class="pb-4 text-right font-bold">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container/50">
+<!-- Row 1 -->
+<tr class="group">
+<td class="py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200 flex-shrink-0 overflow-hidden ring-2 ring-white">
+<img alt="User Profile" data-alt="Professional headshot of a male team member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWzyi6rTx1xSRsp9JJhl8xO1HIfz51DhHRy-Caou2_88Ltmg8SetGCBFRO1-q6whxsNwZFrcDYzQRBXVpLy3JYqcSCxhvDnyZdT3jiIplcG-r6WQ-_jFXgnMhQxTgdWNoXzKtOBc7uG85OrG-_cjtubc-fNTmC3fRh_OLmspoDRAiewCEEjKvczEiQA6_4VwpQH4nBI8SZ6PnHAViIEILbni_YK5sSDY_U1My3Yk4NQW7QjX6v5h15mjQtBPy2pu5OkUIUplpTDeE"/>
+</div>
+<div>
+<p class="font-bold text-on-surface text-sm">Marcus Chen</p>
+<p class="text-xs text-on-surface-variant">marcus@editorial.ai</p>
+</div>
+</div>
+</td>
+<td class="py-5">
+<span class="px-3 py-1 bg-primary-container text-on-primary-container text-[10px] font-black uppercase rounded-full">Admin</span>
+</td>
+<td class="py-5">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<span class="text-sm font-medium">Active</span>
+</div>
+</td>
+<td class="py-5 text-right">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors rounded-lg hover:bg-error/5">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="group">
+<td class="py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200 flex-shrink-0 overflow-hidden ring-2 ring-white">
+<img alt="User Profile" data-alt="Professional headshot of a female team member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb6oAVaMPf7r-6MonvOTLg0H86ONsA7HBrwdp5pRB7oCEuXpeJCoed-xKqpCjqGHVfDdgeDjPB8jJE8BfZ6GH-BGueXvIj3qlldmPmBKbBFI_sr0AJHODKlFKSESXCPAz2JLgkTBwX54mww8FN-WcfG8ou7PB9dvFvOImVOZX6LLJFEX-b4ibkODFFImltC7BA4NWdxIELbv66WDrJtMOHGfd1pcJAAhyPl3d8vN1Lua3FHykaEHEvSS7j-Ycsp5gjdjcUGYV3fGo"/>
+</div>
+<div>
+<p class="font-bold text-on-surface text-sm">Sarah Jenkins</p>
+<p class="text-xs text-on-surface-variant">s.jenkins@editorial.ai</p>
+</div>
+</div>
+</td>
+<td class="py-5">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] font-black uppercase rounded-full">Editor</span>
+</td>
+<td class="py-5">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<span class="text-sm font-medium">Active</span>
+</div>
+</td>
+<td class="py-5 text-right">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors rounded-lg hover:bg-error/5">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="group">
+<td class="py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-200 flex-shrink-0 overflow-hidden ring-2 ring-white">
+<img alt="User Profile" data-alt="Portrait of a male team member smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY-F_JoQUddf4Nzknabloboq5T8quOrZmf3CXmudxoZHUVaxS_B6G_PqAxfgrGSTDv0XSsoxdNfCopTAKREWogYUtwLHBif16DJ6p01iJqpKCsqW2YsvycxIxA_1BflvL6C_B6XXIdWAsD-9Shc8V7KA9KboTpWlUal46BezRAMD38-A-CBSOQUL-Vx6IRUjmmm_0OpXkUCuGAcuciypdsiNcKycYHlFuqUKLWxULgt86T1c_HQZrYTAVprlLBa7DWhNkj4FMxk6w"/>
+</div>
+<div>
+<p class="font-bold text-on-surface text-sm">David Miller</p>
+<p class="text-xs text-on-surface-variant">dmiller@editorial.ai</p>
+</div>
+</div>
+</td>
+<td class="py-5">
+<span class="px-3 py-1 bg-surface-container-high text-on-surface-variant text-[10px] font-black uppercase rounded-full">Viewer</span>
+</td>
+<td class="py-5">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-amber-500"></div>
+<span class="text-sm font-medium">Invited</span>
+</div>
+</td>
+<td class="py-5 text-right">
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors rounded-lg hover:bg-error/5">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Integrations Grid -->
+<div>
+<h3 class="text-xl font-bold headline-font text-on-surface mb-6">Connected Apps</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Slack -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/5 flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-[#4A154B] rounded-2xl flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-white text-2xl" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-on-surface">Slack</h4>
+<span class="text-[10px] font-bold text-green-600 bg-green-50 px-2 py-0.5 rounded uppercase">Connected</span>
+</div>
+<p class="text-xs text-on-surface-variant mb-4 leading-relaxed">Streamline notifications and content updates directly to channels.</p>
+<button class="text-xs font-bold text-primary hover:underline">Configure</button>
+</div>
+</div>
+<!-- GitHub -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/5 flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-[#24292e] rounded-2xl flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-white text-2xl" data-icon="code">code</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-on-surface">GitHub</h4>
+<button class="px-3 py-1 bg-primary text-white text-[10px] font-black uppercase rounded-lg">Connect</button>
+</div>
+<p class="text-xs text-on-surface-variant mb-4 leading-relaxed">Sync editorial documentation with repository files automatically.</p>
+<button class="text-xs font-bold text-slate-400 cursor-not-allowed">Disconnected</button>
+</div>
+</div>
+<!-- Google Drive -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/5 flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center flex-shrink-0 border border-slate-100 shadow-sm">
+<span class="material-symbols-outlined text-blue-500 text-2xl" data-icon="cloud">cloud</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-on-surface">Google Drive</h4>
+<button class="px-3 py-1 bg-primary text-white text-[10px] font-black uppercase rounded-lg">Connect</button>
+</div>
+<p class="text-xs text-on-surface-variant mb-4 leading-relaxed">Access and embed documents, sheets and assets into your editor.</p>
+<button class="text-xs font-bold text-slate-400 cursor-not-allowed">Disconnected</button>
+</div>
+</div>
+<!-- Notion -->
+<div class="bg-surface-container-lowest p-6 rounded-3xl shadow-sm border border-outline-variant/5 flex items-start gap-4 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center flex-shrink-0 border border-slate-100 shadow-sm">
+<span class="material-symbols-outlined text-black text-2xl" data-icon="sticky_note_2">sticky_note_2</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-bold text-on-surface">Notion</h4>
+<button class="px-3 py-1 bg-primary text-white text-[10px] font-black uppercase rounded-lg">Connect</button>
+</div>
+<p class="text-xs text-on-surface-variant mb-4 leading-relaxed">Push final editorial pieces to your Notion workspace databases.</p>
+<button class="text-xs font-bold text-slate-400 cursor-not-allowed">Disconnected</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sidebar Insights: Right Column -->
+<aside class="col-span-12 lg:col-span-4 space-y-8">
+<!-- Perspective Insight Card -->
+<div class="bg-surface-container-highest rounded-3xl p-6 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-1 h-full bg-tertiary"></div>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] font-black uppercase tracking-widest text-tertiary">AI Insight</span>
+</div>
+<h4 class="font-bold text-on-surface mb-2">Team Efficiency Gap</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">Your "Editor" to "Viewer" ratio is higher than industry standard for editorial teams of 5+. Adding 1 more Editor could increase content throughput by 12%.</p>
+</div>
+<!-- Recent Activity Feed (Custom Component) -->
+<div class="bg-surface-container-low rounded-3xl p-6">
+<h4 class="font-bold text-on-surface mb-6 flex items-center justify-between">
+                        Recent Activity
+                        <span class="text-[10px] text-primary cursor-pointer">View All</span>
+</h4>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="person_add">person_add</span>
+</div>
+<div>
+<p class="text-xs text-on-surface"><strong>Marcus</strong> invited <strong>David Miller</strong></p>
+<p class="text-[10px] text-on-surface-variant mt-1">2 hours ago</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="link">link</span>
+</div>
+<div>
+<p class="text-xs text-on-surface"><strong>Slack</strong> integration was updated</p>
+<p class="text-[10px] text-on-surface-variant mt-1">Yesterday at 4:12 PM</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 rounded-full bg-error-container/20 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-error text-sm" data-icon="person_remove">person_remove</span>
+</div>
+<div>
+<p class="text-xs text-on-surface"><strong>Sarah</strong> removed <strong>Alex Rivera</strong></p>
+<p class="text-[10px] text-on-surface-variant mt-1">Oct 24, 2023</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Invite Stats Card -->
+<div class="bg-white rounded-3xl p-8 shadow-sm text-center">
+<div class="w-16 h-16 bg-surface-container rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="group_add">group_add</span>
+</div>
+<h4 class="font-bold text-on-surface mb-2">Pending Invites</h4>
+<div class="text-4xl font-black text-primary mb-4">1</div>
+<p class="text-xs text-on-surface-variant mb-6">You have 4 invite slots remaining on your current Basic plan.</p>
+<button class="w-full py-3 bg-surface-container-low text-on-surface-variant font-bold rounded-xl text-sm hover:bg-surface-container transition-colors">Resend All</button>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="ml-64 w-[calc(100%-16rem)] border-t border-slate-100 bg-white font-['Inter'] text-sm text-slate-500">
+<div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<h2 class="text-xl font-black text-slate-900 mb-4">Editorial Intelligence</h2>
+<p class="text-xs leading-relaxed text-slate-400">Transforming editorial workflows with cutting-edge data intelligence and collaborative precision.</p>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-4">Product</h5>
+<ul class="space-y-3">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Integrations</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">API Reference</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Changelog</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-4">Legal</h5>
+<ul class="space-y-3">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-4">Support</h5>
+<ul class="space-y-3">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-50 flex justify-between items-center text-[10px] font-medium tracking-widest uppercase">
+<span>© 2024 Editorial Intelligence. All rights reserved.</span>
+<div class="flex gap-6">
+<a class="hover:text-indigo-600" href="#">Twitter</a>
+<a class="hover:text-indigo-600" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+</body></html>

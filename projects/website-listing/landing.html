@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Editorial Intelligence | Premium SaaS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .editorial-gradient {
+      background: linear-gradient(135deg, #4052b6 0%, #3346a9 100%);
+    }
+
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "inverse-primary": "#8596ff",
+            "error-container": "#f74b6d",
+            "on-primary": "#f3f1ff",
+            "on-surface": "#212f42",
+            "secondary-container": "#cbceff",
+            "on-primary-fixed-variant": "#001b86",
+            "error": "#b41340",
+            "secondary-dim": "#3d469f",
+            "on-surface-variant": "#4e5c71",
+            "tertiary": "#963777",
+            "error-dim": "#a70138",
+            "surface-tint": "#4052b6",
+            "tertiary-container": "#fe8ed3",
+            "surface-dim": "#bfd6f9",
+            "inverse-on-surface": "#8f9eb4",
+            "on-tertiary": "#ffeef4",
+            "outline": "#6a788d",
+            "surface": "#f4f6ff",
+            "surface-container-high": "#d3e4ff",
+            "secondary-fixed": "#cbceff",
+            "on-tertiary-fixed": "#3a002b",
+            "primary-fixed-dim": "#7a8cf3",
+            "on-secondary": "#f3f1ff",
+            "on-tertiary-container": "#63054b",
+            "tertiary-dim": "#872b6a",
+            "surface-bright": "#f4f6ff",
+            "on-primary-fixed": "#000000",
+            "primary": "#4052b6",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#8899ff",
+            "on-secondary-fixed-variant": "#3e47a0",
+            "background": "#f4f6ff",
+            "on-error-container": "#510017",
+            "primary-container": "#8899ff",
+            "primary-dim": "#3346a9",
+            "tertiary-fixed": "#fe8ed3",
+            "secondary-fixed-dim": "#babfff",
+            "surface-container": "#dce9ff",
+            "on-error": "#ffefef",
+            "secondary": "#4953ac",
+            "on-secondary-container": "#343d96",
+            "surface-container-low": "#eaf1ff",
+            "on-tertiary-fixed-variant": "#6e1355",
+            "on-primary-container": "#00156e",
+            "on-secondary-fixed": "#1f2882",
+            "outline-variant": "#a0aec5",
+            "inverse-surface": "#010f20",
+            "on-background": "#212f42",
+            "tertiary-fixed-dim": "#ee81c5",
+            "surface-variant": "#c9deff",
+            "surface-container-highest": "#c9deff"
+          },
+          fontFamily: {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-surface font-body text-on-surface-variant antialiased">
+  <!-- TopNavBar -->
+  <nav
+    class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] font-['Plus_Jakarta_Sans'] antialiased tracking-tight">
+    <div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+      <div class="flex items-center gap-12">
+        <span class="text-2xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</span>
+        <div class="hidden md:flex gap-8">
+          <a class="text-indigo-600 font-bold border-b-2 border-indigo-600 transition-colors duration-200"
+            href="#">Solutions</a>
+          <a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200"
+            href="#">Pricing</a>
+          <a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200"
+            href="#">Resources</a>
+          <a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200"
+            href="#">Company</a>
+        </div>
+      </div>
+      <div class="flex items-center gap-6">
+        <div class="flex items-center gap-4 mr-4">
+          <span
+            class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">notifications</span>
+          <span
+            class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors">search</span>
+        </div>
+        <button class="text-slate-600 font-semibold hover:text-indigo-500 transition-colors">Login</button>
+        <button
+          class="editorial-gradient text-on-primary px-6 py-2.5 rounded-lg font-bold shadow-lg hover:translate-y-[-1px] transition-all active:scale-95">Get
+          Started</button>
+      </div>
+    </div>
+  </nav>
+  <main class="pt-20">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-surface py-24 md:py-32">
+      <div class="absolute top-0 right-0 w-1/2 h-full opacity-20 pointer-events-none">
+        <div class="absolute top-1/4 right-0 w-[500px] h-[500px] bg-primary-container rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-[300px] h-[300px] bg-tertiary-container rounded-full blur-[100px]">
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-8 relative z-10">
+        <div class="max-w-3xl">
+          <span
+            class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest text-primary uppercase bg-primary-container/30 rounded-full">Evolution
+            of Content</span>
+          <h1
+            class="text-6xl md:text-8xl font-headline font-extrabold text-on-surface leading-[1.1] tracking-tighter mb-8">
+            The Editorial Intelligence</h1>
+          <p class="text-xl md:text-2xl text-on-surface-variant font-light mb-10 leading-relaxed max-w-2xl">
+            Experience the world's most advanced editorial engine. Automate precision, curate with intent, and transform
+            raw data into authoritative storytelling.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button
+              class="editorial-gradient text-on-primary px-10 py-5 rounded-xl font-bold text-lg shadow-xl shadow-primary/20 hover:shadow-2xl transition-all active:scale-95">Start
+              Your Free Trial</button>
+            <button
+              class="bg-surface-container-lowest text-on-surface px-10 py-5 rounded-xl font-bold text-lg border border-outline-variant/15 hover:bg-surface-container transition-all">View
+              Demo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Social Proof -->
+    <section class="py-12 bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-8">
+        <p class="text-center text-sm font-bold tracking-widest text-on-surface-variant/60 uppercase mb-10">Trusted by
+          Global Media Leaders</p>
+        <div
+          class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+          <img alt="Partner Logo" class="h-8 w-auto" data-alt="Minimalist corporate logo for a global news organization"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9NrW4UvCjAfJf1KV_V2Y8HU83DYh-PJfppuzmT2DFv0fG2o7SsCf1b_hotft6ZM4ftqQ1seFPs5DmGaV6PyL8hLozx4fXMuw7wFrXh1kHDrffpOD9e39bFkSOESEtSD1N6XLjKCnVZOy3L-y91n4P7N7u0bdgEhfjd_Kn4mrwGKWWa8WZcYF0RpKre_qVkHczJVA_De395RGG4DirXeZPTUSsep3Y1DzCAw3Z-NXXwls75fQWqOfao1J8aF0O6Y5Dw0-3M6zAohQ" />
+          <img alt="Partner Logo" class="h-8 w-auto" data-alt="Professional logo for a digital publishing house"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxDWP09BmYPdHbXw87VTVO6gGzQAQbOM0CwI89e8qXgzPj8LuCzEbmnjAogpQcWHx22iaW7TfLuzTyoByVJtq9EqjvcKEnXyr-qfTrQm1ewe4pdV-KFdkKmgl5VVb-c4Oiyx_QzkCSqABh21tTFDSFhJBiNvmC5eXakWN5Ze_twrM3ZUA3TesQx7KtNIu9SIN_3MLi0jgXoYaOUCx8DHIaPx9dQduhWGG1nuyHtLHtsJW_alhUu0-wsZ0b2519HtsynBeRyuLYGhU" />
+          <img alt="Partner Logo" class="h-8 w-auto" data-alt="Sleek abstract logo for a media tech company"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUy14Q9UQtL_v0INYIgnAXNJCuIjAfFw75UvyPyJ1g29Tf-tbhRQ8qYkvAzZlG_zz939PG3sWSzyjHVP0Z_yLxXYCgYsMLYK7hhIkCYrhKOeETL3MJwQgQvvhQyvWSVda_DpBX7klZBuipzVdH5futk8r5rTXchedD5kPwg7OLiaaBR2gXZUkPHOksPd_gRxyoRq0XXg4TjSjynDcJMYUdnRk8YrKzcAUVGIynt3SOfKJX9WX_pxGN9KrmEOwD15PMBK5whNEhn18" />
+          <img alt="Partner Logo" class="h-8 w-auto" data-alt="Modern geometric logo for a content agency"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKSXcy9duua_sD75Y89hrGnYi5pa25TpbgH7zcWcA190CjEycgJvbd35FJU16sX4hpMu_iHSgXk3mFsAjsdsZIEBkcEZyq5-iPQ8oC6FlXF1x90HeVeGYlJcG5JaIQYn200vTUTWD9klNmYTpInJHLYylB-_fRrwoZmEjtJcCU9FFH-LycStzYYXEtQv8Jpxsso35kinRiWZcjZ_N1m_kb_yVe-CFL0Mot2eI7dd2ycHwSjzUc_eaQZATrDAQxCceHvipHS_PEHns" />
+          <img alt="Partner Logo" class="h-8 w-auto" data-alt="Elegant typographic logo for a premium publisher"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMStyGC6xZH-iSc1UF0nITdWc1km4ZuO1zdc_biOAn-pqR-xOAt3TB2MRMzWq6Q3V6Sjn_6EeMDkpzPHaE7x0doBEWI5Jz6ucDg1rRufpxjeJJkgnA9vfPUAtoruEJKje8adoVCsPDmyo8mOujbbgCOvwOFFt1zI4gjdslUTEderYUVnKcnybqvxSx1sEZf06egG34EeM3E9n3lVvwJ-OXz2MTMo1DTox6YBjVvcWeJxlhI-smeMINTUlLOuSS72tu0W3sBgBabsQ" />
+        </div>
+      </div>
+    </section>
+    <!-- Feature 1: Image Left / Text Right -->
+    <section class="py-24 bg-surface">
+      <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-20 items-center">
+        <div class="relative order-2 md:order-1">
+          <div class="absolute inset-0 bg-primary/5 rounded-3xl -rotate-3 scale-105"></div>
+          <img alt="Dashboard" class="relative z-10 rounded-3xl shadow-2xl"
+            data-alt="High-resolution editorial analytics dashboard showing complex data visualizations"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY0kVOJ6-IcxjLYsHdscZiywgkdZu--GRfujRclRvZn-lRoq0xpUI7XaYniGnOtIIHtD13gCSoaORV6B4QUXtVMep70udbZsr5meCVvTtd9xXAWEE9z-qATxHpsYSWNYbHf1f-dMgZ_FxWoXUdmxK_B0nIEqAWOrIkqxy6WGNB1uMIZFvcbzsCbYxoF-QLRIhcvUZMTq3ZoWmYKXceFrM4Eaj6uBAZX5LZQVeLdPHU2lJEcz1KU_uh_LY5Nbld9TFTlJHfkkDBTPI" />
+        </div>
+        <div class="order-1 md:order-2">
+          <div class="w-12 h-12 bg-primary-container/30 text-primary flex items-center justify-center rounded-xl mb-6">
+            <span class="material-symbols-outlined">insights</span>
+          </div>
+          <h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-surface mb-6 tracking-tight">Curation
+            Meets Intuition</h2>
+          <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+            Our proprietary AI doesn't just check for grammar. It understands tone, sentiment, and narrative flow,
+            ensuring every piece of content aligns with your brand's unique editorial voice.
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-center gap-3 text-on-surface font-semibold">
+              <span class="material-symbols-outlined text-primary"
+                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Sentiment-aware content optimization
+            </li>
+            <li class="flex items-center gap-3 text-on-surface font-semibold">
+              <span class="material-symbols-outlined text-primary"
+                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Real-time brand voice alignment
+            </li>
+            <li class="flex items-center gap-3 text-on-surface font-semibold">
+              <span class="material-symbols-outlined text-primary"
+                style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              Automated fact-checking integration
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- Feature 2: Text Left / Image Right -->
+    <section class="py-24 bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-20 items-center">
+        <div>
+          <div
+            class="w-12 h-12 bg-tertiary-container/30 text-tertiary flex items-center justify-center rounded-xl mb-6">
+            <span class="material-symbols-outlined">auto_awesome</span>
+          </div>
+          <h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-surface mb-6 tracking-tight">Seamless
+            Automation</h2>
+          <p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+            Scale your content production without losing the human touch. Our workflow automation handles the repetitive
+            tasks, letting your writers focus on deep research and creative storytelling.
+          </p>
+          <div class="grid grid-cols-2 gap-6">
+            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10">
+              <span class="text-3xl font-black text-primary mb-2 block">45%</span>
+              <span class="text-sm font-bold text-on-surface uppercase tracking-wider">Efficiency Gain</span>
+            </div>
+            <div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/10">
+              <span class="text-3xl font-black text-tertiary mb-2 block">10x</span>
+              <span class="text-sm font-bold text-on-surface uppercase tracking-wider">Faster Output</span>
+            </div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="absolute inset-0 bg-tertiary/5 rounded-3xl rotate-3 scale-105"></div>
+          <img alt="Automation interface" class="relative z-10 rounded-3xl shadow-2xl"
+            data-alt="Clean and modern automation workflow interface with drag and drop nodes"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVU6NbTqqPjlzZD2LD_w76a3LChC1zhPIrIGfKpbmiAzmS1zFGmnnt-EAyQ9kErOxgscNo5WENrVebZdXaujFP9xdqPvLqSIFAU8Go3UJRBRcOvjGVlZilRnJq2XhGzrBbY5_jaI7L37ENf9DHSmmxj4QrZ-dvKSr613hgFihH93aDhXMuiTWu-pVYODu1tlqCIQ8QeoeIdYChfISr34hZN3rwb_iPam3TibqbmIZuAUqhqV7MbAy1iCz2Xz4NX9kdRtzjYk3xlKc" />
+        </div>
+      </div>
+    </section>
+    <!-- Stats Block -->
+    <section class="py-24 bg-inverse-surface text-on-primary">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+          <div>
+            <span class="text-5xl md:text-6xl font-headline font-black mb-2 block">50k+</span>
+            <span class="text-sm font-bold text-inverse-on-surface uppercase tracking-[0.2em]">Active Users</span>
+          </div>
+          <div>
+            <span class="text-5xl md:text-6xl font-headline font-black mb-2 block">1M+</span>
+            <span class="text-sm font-bold text-inverse-on-surface uppercase tracking-[0.2em]">Daily Edits</span>
+          </div>
+          <div>
+            <span class="text-5xl md:text-6xl font-headline font-black mb-2 block">99.9%</span>
+            <span class="text-sm font-bold text-inverse-on-surface uppercase tracking-[0.2em]">Accuracy Rating</span>
+          </div>
+          <div>
+            <span class="text-5xl md:text-6xl font-headline font-black mb-2 block">24/7</span>
+            <span class="text-sm font-bold text-inverse-on-surface uppercase tracking-[0.2em]">AI Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="py-24 bg-surface">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="text-center mb-20">
+          <h2 class="text-4xl md:text-5xl font-headline font-extrabold text-on-surface mb-4 tracking-tight">The Voice of
+            Authority</h2>
+          <p class="text-on-surface-variant">Hear from the editors shaping the future of digital media.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div
+            class="bg-surface-container-low p-10 rounded-3xl flex flex-col justify-between border border-outline-variant/5">
+            <div class="mb-8">
+              <span class="material-symbols-outlined text-primary text-5xl opacity-30 mb-4"
+                style="font-variation-settings: 'FILL' 1;">format_quote</span>
+              <p class="text-lg text-on-surface font-medium leading-relaxed italic">
+                "The level of narrative intelligence in this platform is unmatched. It's like having a senior editor
+                sitting next to every writer."
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <img alt="Avatar" class="w-12 h-12 rounded-full object-cover"
+                data-alt="Portrait of a professional female editorial director"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzGh9DAD4XnBIp2ArnLU-gKUqa3lj-6K7rnfzaV6nZeRpnSDXJmNAsFQXDyf6Z3abzQQ21jZhfRJU5DnGDTYQyS2uCgPKxAwvDCN-MV3hgXEFJs3bosXEU_mz0HFUXJM0k5PxKgpJCvf-gcQ6MlrHVlUF-ber6w6ucyPcgEzURIUufBoFgYxi6TqclEurOLWZmt3FdqJIq00BCJ83oM0_FyUxdJEIjdXfWwtxLGLoQCLORCOIqwoKMFEMiomTKkVLm3z6HE_F-MGM" />
+              <div>
+                <span class="block font-bold text-on-surface">Sarah Jenkins</span>
+                <span class="text-sm text-on-surface-variant">Editor in Chief, Nexus Media</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="bg-surface-container p-10 rounded-3xl flex flex-col justify-between shadow-xl shadow-primary/5">
+            <div class="mb-8">
+              <span class="material-symbols-outlined text-tertiary text-5xl opacity-30 mb-4"
+                style="font-variation-settings: 'FILL' 1;">format_quote</span>
+              <p class="text-lg text-on-surface font-medium leading-relaxed italic">
+                "Automation that actually understands context. We've scaled our daily output by 300% without
+                compromising on quality."
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <img alt="Avatar" class="w-12 h-12 rounded-full object-cover"
+                data-alt="Portrait of a smiling male content strategist"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK4vD69Dp-Iq5OmH3lojzM9oXgy1puIDHZTKCX0TLSadOxIIA0tuT7KmYQiSILonaqnL3XhCQXOmS2J1_Q3NKlWjfegAYHBULYoQalYm0GTv4znBNxs2CfJPTWxgUr35p4rBNJhxPCeZd-J0zZIysp5yDAL9qiuMgjaGhs1nTpGBzjwWJCvPyARWoK6aufSEqEAQQl-Q61N6IkQBdfnM8jqgFt_S9aJ8hGvtWxPu29wLATUghBCD9pfdw7q2_2jZMylmTryL3hnrY" />
+              <div>
+                <span class="block font-bold text-on-surface">Marcus Thorne</span>
+                <span class="text-sm text-on-surface-variant">Head of Content, Velocity</span>
+              </div>
+            </div>
+          </div>
+          <!-- Testimonial 3 -->
+          <div
+            class="bg-surface-container-low p-10 rounded-3xl flex flex-col justify-between border border-outline-variant/5">
+            <div class="mb-8">
+              <span class="material-symbols-outlined text-primary text-5xl opacity-30 mb-4"
+                style="font-variation-settings: 'FILL' 1;">format_quote</span>
+              <p class="text-lg text-on-surface font-medium leading-relaxed italic">
+                "Our team's morale has skyrocketed now that the tedious tasks are automated. It's a game-changer for
+                digital publishing."
+              </p>
+            </div>
+            <div class="flex items-center gap-4">
+              <img alt="Avatar" class="w-12 h-12 rounded-full object-cover"
+                data-alt="Portrait of a professional female media executive"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMfwxwP6DuhBM6M8V4gR9zF_4zewc415Oc7JMv2hZ2szBi640bOLxuS1A30kYRHygJKaFQDEoPzz9Jg8Ms4-aAv7TlZD-kwuJx_mZx9jmAxfpdExsitnHl_HsmM16Fks2c7eNBkmhMb5XKl6oQcvvL94IpMeVv_UginPnvd-4M-eMEucsQbuI-G52rBsC-8uzkQZ3cuZ_UCZ37MmwhNTNeCGudSpQcqoW_yDS5uBePTPBSkxr39gqGl3Gn3_VzfCcoVgxHmEZzVmw" />
+              <div>
+                <span class="block font-bold text-on-surface">Elena Rodriguez</span>
+                <span class="text-sm text-on-surface-variant">VP Growth, Global Press</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Final CTA Section -->
+    <section class="py-24 px-8">
+      <div
+        class="max-w-6xl mx-auto editorial-gradient rounded-[3rem] p-12 md:p-24 text-center text-on-primary shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+          <div class="absolute -top-24 -left-24 w-96 h-96 bg-white rounded-full blur-[100px]"></div>
+          <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-tertiary rounded-full blur-[100px]"></div>
+        </div>
+        <div class="relative z-10">
+          <h2 class="text-5xl md:text-7xl font-headline font-black mb-8 leading-tight tracking-tight">Ready to elevate
+            your intelligence?</h2>
+          <p class="text-xl md:text-2xl text-on-primary/80 mb-12 max-w-2xl mx-auto">Join the new era of high-precision
+            editorial management. Your free 14-day trial starts now.</p>
+          <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <button
+              class="bg-white text-primary px-12 py-6 rounded-2xl font-black text-xl hover:bg-surface-container transition-all shadow-xl active:scale-95">Get
+              Started for Free</button>
+            <button
+              class="bg-primary-dim/30 text-white border border-white/20 px-12 py-6 rounded-2xl font-black text-xl hover:bg-primary-dim/50 transition-all active:scale-95">Schedule
+              a Demo</button>
+          </div>
+          <p class="mt-10 text-sm text-on-primary/60 font-medium">No credit card required. Cancel anytime.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="w-full border-t border-slate-100 bg-white dark:bg-slate-900 font-['Inter']">
+    <div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="md:col-span-1">
+        <span class="text-xl font-black text-slate-900 dark:text-white mb-6 block tracking-tighter">Editorial
+          Intelligence</span>
+        <p class="text-sm text-slate-500 mb-6">Defining the next generation of narrative and content intelligence
+          systems.</p>
+        <div class="flex gap-4">
+          <span
+            class="material-symbols-outlined text-slate-400 hover:text-indigo-600 cursor-pointer transition-colors">public</span>
+          <span
+            class="material-symbols-outlined text-slate-400 hover:text-indigo-600 cursor-pointer transition-colors">alternate_email</span>
+          <span
+            class="material-symbols-outlined text-slate-400 hover:text-indigo-600 cursor-pointer transition-colors">groups</span>
+        </div>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 mb-6 uppercase text-xs tracking-widest">Platform</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Intelligence Engine</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Workflow Automation</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Content API</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Enterprise Security</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 mb-6 uppercase text-xs tracking-widest">Company</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">About Us</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Blog</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Press Kit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 mb-6 uppercase text-xs tracking-widest">Legal</h4>
+        <ul class="space-y-4">
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+          <li><a class="text-slate-500 hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+        </ul>
+      </div>
+    </div>
+    <div
+      class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-50 flex flex-col md:row justify-between items-center gap-4">
+      <span class="text-xs text-slate-400">© 2024 Editorial Intelligence. All rights reserved.</span>
+      <div class="flex gap-8">
+        <span class="text-xs text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">Sitemap</span>
+        <span class="text-xs text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">Cookies</span>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

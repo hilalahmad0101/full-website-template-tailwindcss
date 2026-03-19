@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Analytics Dashboard - Editorial Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- SideNavBar (Authority: JSON) -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-slate-50 dark:bg-slate-950 flex flex-col p-6 space-y-8 font-['Plus_Jakarta_Sans'] text-sm font-semibold flat no-border">
+<div class="flex items-center space-x-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-icon="analytics" style="font-variation-settings: 'FILL' 1;">analytics</span>
+</div>
+<div>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white leading-tight">Editorial Intelligence</h2>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60">Premium SaaS</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Active State Logic: Analytics is the current page -->
+<a class="flex items-center space-x-3 p-3 transition-transform duration-200 hover:translate-x-1 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 p-3 transition-all duration-200 bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 shadow-sm rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="insights" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center space-x-3 p-3 transition-transform duration-200 hover:translate-x-1 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span>Team</span>
+</a>
+<a class="flex items-center space-x-3 p-3 transition-transform duration-200 hover:translate-x-1 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="bg-primary-container/20 rounded-2xl p-5 space-y-4">
+<p class="text-xs text-on-primary-container font-bold leading-snug">Unlock deeper insights with Advanced Reporting.</p>
+<button class="w-full py-2 bg-primary text-on-primary rounded-lg text-xs font-bold hover:opacity-90 transition-opacity">Upgrade Pro</button>
+</div>
+<div class="pt-6 space-y-2">
+<a class="flex items-center space-x-3 p-3 text-slate-500 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span>Help Center</span>
+</a>
+<a class="flex items-center space-x-3 p-3 text-slate-500 hover:text-error transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen overflow-y-auto hide-scrollbar bg-surface relative">
+<!-- Header Bar -->
+<header class="sticky top-0 z-30 flex justify-between items-center px-10 py-8 bg-surface/80 backdrop-blur-xl">
+<div>
+<h1 class="font-headline text-3xl font-extrabold tracking-tight text-on-surface">Content Performance</h1>
+<p class="text-on-surface-variant font-medium mt-1">Real-time engagement and sentiment metrics.</p>
+</div>
+<div class="flex items-center space-x-4">
+<div class="flex items-center bg-surface-container-low px-4 py-2 rounded-xl text-sm font-semibold text-on-surface-variant">
+<span class="material-symbols-outlined text-sm mr-2" data-icon="calendar_today">calendar_today</span>
+                    Oct 01 - Oct 31, 2024
+                    <span class="material-symbols-outlined text-sm ml-2" data-icon="expand_more">expand_more</span>
+</div>
+<div class="flex space-x-2">
+<button class="flex items-center px-4 py-2 bg-surface-container-lowest text-on-surface-variant font-bold rounded-xl border border-outline-variant/15 hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined mr-2" data-icon="download">download</span>
+                        Export CSV
+                    </button>
+<button class="flex items-center px-4 py-2 bg-primary text-on-primary font-bold rounded-xl shadow-lg shadow-primary/20 hover:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined mr-2" data-icon="picture_as_pdf">picture_as_pdf</span>
+                        Download PDF
+                    </button>
+</div>
+</div>
+</header>
+<!-- Stats Grid (Bento Style) -->
+<div class="px-10 pb-12 grid grid-cols-12 gap-6">
+<!-- Filter Row -->
+<div class="col-span-12 flex items-center justify-between mb-2">
+<div class="flex space-x-4">
+<button class="px-4 py-1.5 rounded-full bg-primary text-on-primary text-sm font-bold">All Channels</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant text-sm font-bold hover:bg-surface-container-high">Newsletter</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant text-sm font-bold hover:bg-surface-container-high">Editorial Site</button>
+<button class="px-4 py-1.5 rounded-full bg-surface-container text-on-surface-variant text-sm font-bold hover:bg-surface-container-high">Social</button>
+</div>
+<div class="flex items-center text-sm font-bold text-primary">
+<span class="material-symbols-outlined mr-1" data-icon="filter_list">filter_list</span>
+                    More Filters
+                </div>
+</div>
+<!-- Key Metric Cards -->
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/10 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</div>
+<span class="text-xs font-bold text-success text-indigo-600">+12.5%</span>
+</div>
+<p class="text-sm font-semibold text-on-surface-variant">Total Impressions</p>
+<h3 class="text-2xl font-black mt-1">2,482,901</h3>
+</div>
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/10 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-tertiary/10 rounded-lg text-tertiary">
+<span class="material-symbols-outlined" data-icon="thumb_up">thumb_up</span>
+</div>
+<span class="text-xs font-bold text-indigo-600">+4.2%</span>
+</div>
+<p class="text-sm font-semibold text-on-surface-variant">Avg. Engagement</p>
+<h3 class="text-2xl font-black mt-1">64.8%</h3>
+</div>
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/10 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-secondary/10 rounded-lg text-secondary">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</div>
+<span class="text-xs font-bold text-indigo-600">+18.1%</span>
+</div>
+<p class="text-sm font-semibold text-on-surface-variant">Total Comments</p>
+<h3 class="text-2xl font-black mt-1">12,409</h3>
+</div>
+<div class="col-span-12 md:col-span-3 bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/10 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="p-2 bg-error/10 rounded-lg text-error">
+<span class="material-symbols-outlined" data-icon="speed">speed</span>
+</div>
+<span class="text-xs font-bold text-error">-2.4%</span>
+</div>
+<p class="text-sm font-semibold text-on-surface-variant">Bounce Rate</p>
+<h3 class="text-2xl font-black mt-1">14.2%</h3>
+</div>
+<!-- Main Engagement Chart (Bar Chart Visual) -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/10 shadow-sm">
+<div class="flex items-center justify-between mb-8">
+<h4 class="text-lg font-bold">Engagement Trends</h4>
+<select class="bg-surface-container-low border-none rounded-lg text-xs font-bold py-1.5 focus:ring-primary">
+<option>Last 30 Days</option>
+<option>Last 60 Days</option>
+</select>
+</div>
+<div class="h-64 flex items-end justify-between space-x-2">
+<!-- Custom Bar Chart Simulation -->
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[40%]" title="Mon">
+<div class="absolute bottom-full left-0 right-0 mb-2 text-center opacity-0 group-hover:opacity-100 transition-opacity font-bold text-[10px]">1.2M</div>
+</div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[55%]" title="Tue"></div>
+<div class="flex-1 bg-primary rounded-t-lg group relative h-[85%]" title="Wed">
+<div class="absolute bottom-full left-0 right-0 mb-2 text-center opacity-100 font-bold text-[10px] text-primary">2.4M</div>
+</div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[65%]" title="Thu"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[45%]" title="Fri"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[30%]" title="Sat"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[25%]" title="Sun"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[50%]" title="Mon"></div>
+<div class="flex-1 bg-secondary rounded-t-lg group relative h-[75%]" title="Tue"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[60%]" title="Wed"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[90%]" title="Thu"></div>
+<div class="flex-1 bg-surface-container rounded-t-lg group relative h-[70%]" title="Fri"></div>
+</div>
+<div class="flex justify-between mt-4 text-[10px] font-bold text-on-surface-variant tracking-widest uppercase opacity-60">
+<span>Oct 01</span>
+<span>Oct 08</span>
+<span>Oct 15</span>
+<span>Oct 22</span>
+<span>Oct 31</span>
+</div>
+</div>
+<!-- Sentiment Analysis (Doughnut Chart Visual) -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/10 shadow-sm flex flex-col items-center">
+<div class="w-full mb-6">
+<h4 class="text-lg font-bold">Sentiment Analysis</h4>
+<p class="text-xs text-on-surface-variant font-medium">AI-driven perception analysis</p>
+</div>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<!-- SVG Doughnut Simulation -->
+<svg class="w-full h-full transform -rotate-90">
+<circle cx="96" cy="96" fill="transparent" r="80" stroke="#f4f6ff" stroke-width="12"></circle>
+<!-- Positive (Indigo) -->
+<circle cx="96" cy="96" fill="transparent" r="80" stroke="#4052b6" stroke-dasharray="502" stroke-dashoffset="150" stroke-linecap="round" stroke-width="14"></circle>
+<!-- Neutral (Secondary) -->
+<circle cx="96" cy="96" fill="transparent" r="80" stroke="#cbceff" stroke-dasharray="502" stroke-dashoffset="400" stroke-linecap="round" stroke-width="14"></circle>
+<!-- Negative (Error) -->
+<circle cx="96" cy="96" fill="transparent" r="80" stroke="#b41340" stroke-dasharray="502" stroke-dashoffset="480" stroke-linecap="round" stroke-width="14"></circle>
+</svg>
+<div class="absolute text-center">
+<span class="block text-3xl font-black">74%</span>
+<span class="block text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Positive</span>
+</div>
+</div>
+<div class="w-full mt-8 space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center text-sm font-semibold">
+<span class="w-3 h-3 rounded-full bg-primary mr-2"></span>
+                            Positive
+                        </div>
+<span class="text-sm font-bold">74%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center text-sm font-semibold">
+<span class="w-3 h-3 rounded-full bg-secondary-container mr-2"></span>
+                            Neutral
+                        </div>
+<span class="text-sm font-bold">21%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center text-sm font-semibold">
+<span class="w-3 h-3 rounded-full bg-error mr-2"></span>
+                            Negative
+                        </div>
+<span class="text-sm font-bold">5%</span>
+</div>
+</div>
+</div>
+<!-- Detailed Table Views (Top Performing Content) -->
+<div class="col-span-12 bg-surface-container-lowest rounded-2xl border border-outline-variant/10 shadow-sm overflow-hidden">
+<div class="p-8 flex justify-between items-center border-b border-outline-variant/10">
+<div>
+<h4 class="text-lg font-bold">Top Performing Content</h4>
+<p class="text-xs text-on-surface-variant font-medium mt-1">Ordered by engagement velocity</p>
+</div>
+<button class="text-sm font-bold text-primary hover:underline">View All Content</button>
+</div>
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low/50">
+<tr>
+<th class="px-8 py-4 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Content Title</th>
+<th class="px-8 py-4 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Channel</th>
+<th class="px-8 py-4 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Reach</th>
+<th class="px-8 py-4 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest">Sentiment</th>
+<th class="px-8 py-4 text-[11px] font-bold text-on-surface-variant uppercase tracking-widest text-right">Conversion</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded bg-surface-container mr-4 overflow-hidden">
+<img alt="Tech Article" class="w-full h-full object-cover" data-alt="Corporate office building reflection architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0zZzZtDOxTjiJKHCt6iHFxIcohqhK7e_TJHS9PvfPcalHz6qe85pTGaEYhkWpnN8D3ADDNM9UZlW38RRlpFdmrrmKpncer18tEK4YvZSjlP7dnlIS6Q_rYplgQ-GgZmKv2ce9XYQPtuaVL8D2Xg0CpKeNu1qw3maar7FQKKApy9G-MuVXYVlGIDUDDLGFrTJ3JarLw73sDM29b3187Hyv3NVWC-Ogz5uZlQUF4IVTfvAhI5OSDtwB3J_D0wX_7e_-JHS3-U3kXCE"/>
+</div>
+<span class="text-sm font-bold">The Future of AI Editorial Workflows</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="px-2 py-1 bg-primary/10 text-primary text-[10px] font-black rounded uppercase">Newsletter</span>
+</td>
+<td class="px-8 py-5 font-semibold text-sm">45.2K</td>
+<td class="px-8 py-5">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-indigo-600 text-sm" data-icon="mood">mood</span>
+<span class="text-sm font-semibold">92%</span>
+</div>
+</td>
+<td class="px-8 py-5 text-right font-black text-sm text-on-surface">4.8%</td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded bg-surface-container mr-4 overflow-hidden">
+<img alt="Data Chart" class="w-full h-full object-cover" data-alt="Clean abstract financial charts background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYyO_Wx4JSKeEDuw2jo2yvRteQ6ktophyD1fanT_oWiv2f1MxRqNjZlYkF1C0RH9KvWCyQoN8EsihDuRr7V8P9GexdSkKdahOKzoXjfVe_Njih1x9qZ3YLjPXuSO3WlJpwaqLz3G8HplG6LRcryD8MtnkvpR2BL13dWbgDnkONn4mlK8fOkKkbRuH9hARd9f_GiGO8yWsEc14e6c9sC-2qpXuvaqmzVyLf6CEKSI6MkPPigOZBH30UY25QMsxPA-s6wXc7ARG96ik"/>
+</div>
+<span class="text-sm font-bold">Q4 Market Sentiment Analysis</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="px-2 py-1 bg-tertiary/10 text-tertiary text-[10px] font-black rounded uppercase">Blog Post</span>
+</td>
+<td class="px-8 py-5 font-semibold text-sm">32.1K</td>
+<td class="px-8 py-5">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="sentiment_neutral">sentiment_neutral</span>
+<span class="text-sm font-semibold">68%</span>
+</div>
+</td>
+<td class="px-8 py-5 text-right font-black text-sm text-on-surface">2.1%</td>
+</tr>
+<tr class="hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center">
+<div class="w-10 h-10 rounded bg-surface-container mr-4 overflow-hidden">
+<img alt="Meeting" class="w-full h-full object-cover" data-alt="Modern office meeting table top view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYI3kc_r4emnSL_J4YxQ1QDmmRlaO9Pd781IqOzRMB_fvYCftMu4qk6dSzy1u6DABUl9yecuCGEJ7viMeW91Wd8MvSeX0UOuVCI0LdgncbaJVJNy87n3n-xWJOuBUv4W91dgSWrup9lQgqwAF-V1Xv-_Ki796wQZ_Q-rqw9p5JrC9oO0-RXuzDw7L8Q2A66BL9Qxokwvoa41uLOAFK-s3B2gfVAa3XYprzdAlDTOl_JCSVnuG_CKZJX3a8RGWIeGZbDH29vpYdjdY"/>
+</div>
+<span class="text-sm font-bold">Strategies for Digital Resilience</span>
+</div>
+</td>
+<td class="px-8 py-5">
+<span class="px-2 py-1 bg-secondary/10 text-secondary text-[10px] font-black rounded uppercase">Whitepaper</span>
+</td>
+<td class="px-8 py-5 font-semibold text-sm">18.4K</td>
+<td class="px-8 py-5">
+<div class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-indigo-600 text-sm" data-icon="mood">mood</span>
+<span class="text-sm font-semibold">88%</span>
+</div>
+</td>
+<td class="px-8 py-5 text-right font-black text-sm text-on-surface">12.5%</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Perspective Insight Card (Signature Component) -->
+<div class="col-span-12 bg-surface-container-highest p-8 rounded-2xl border-l-4 border-tertiary flex items-start gap-6">
+<div class="w-14 h-14 bg-white/50 backdrop-blur rounded-xl flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="psychology">psychology</span>
+</div>
+<div>
+<h5 class="text-lg font-bold text-on-surface leading-tight">AI Content Optimization Insight</h5>
+<p class="mt-2 text-on-surface-variant font-medium leading-relaxed">
+                        Our analysis indicates that long-form content published on Tuesday mornings (EST) yields a **24% higher engagement rate** than any other time slot. Consider shifting your "Deep Dive" series to the 09:00 AM window for maximum reach.
+                    </p>
+<div class="mt-6 flex gap-4">
+<button class="px-5 py-2 bg-inverse-surface text-surface rounded-lg text-sm font-bold">Apply Strategy</button>
+<button class="px-5 py-2 text-on-surface-variant font-bold text-sm">Dismiss</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer (Authority: JSON) -->
+<footer class="w-full border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 mt-12">
+<div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-1">
+<span class="text-xl font-black text-slate-900 dark:text-white tracking-tighter">Editorial Intelligence</span>
+<p class="mt-4 text-slate-500 dark:text-slate-400 font-['Inter'] text-sm leading-relaxed">
+                        Providing the tools for precision journalism and data-driven storytelling.
+                    </p>
+</div>
+<div>
+<h6 class="text-slate-900 dark:text-white font-bold mb-4">Product</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Features</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Integrations</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Pricing</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm font-semibold text-slate-900" href="#">Status</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-slate-900 dark:text-white font-bold mb-4">Support</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Documentation</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">API Reference</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-slate-900 dark:text-white font-bold mb-4">Security</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Security Hub</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Compliance</a></li>
+<li><a class="text-slate-500 hover:text-indigo-600 transition-colors text-sm" href="#">Enterprise Data</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-100 dark:border-slate-800 flex justify-between items-center">
+<p class="font-['Inter'] text-sm text-slate-500 dark:text-slate-400">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex space-x-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600" data-icon="language">language</span>
+</div>
+</div>
+</footer>
+</main>
+</body></html>

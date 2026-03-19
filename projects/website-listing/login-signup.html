@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Intelligence | Access</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "inverse-primary": "#8596ff",
+                "error-container": "#f74b6d",
+                "on-primary": "#f3f1ff",
+                "on-surface": "#212f42",
+                "secondary-container": "#cbceff",
+                "on-primary-fixed-variant": "#001b86",
+                "error": "#b41340",
+                "secondary-dim": "#3d469f",
+                "on-surface-variant": "#4e5c71",
+                "tertiary": "#963777",
+                "error-dim": "#a70138",
+                "surface-tint": "#4052b6",
+                "tertiary-container": "#fe8ed3",
+                "surface-dim": "#bfd6f9",
+                "inverse-on-surface": "#8f9eb4",
+                "on-tertiary": "#ffeef4",
+                "outline": "#6a788d",
+                "surface": "#f4f6ff",
+                "surface-container-high": "#d3e4ff",
+                "secondary-fixed": "#cbceff",
+                "on-tertiary-fixed": "#3a002b",
+                "primary-fixed-dim": "#7a8cf3",
+                "on-secondary": "#f3f1ff",
+                "on-tertiary-container": "#63054b",
+                "tertiary-dim": "#872b6a",
+                "surface-bright": "#f4f6ff",
+                "on-primary-fixed": "#000000",
+                "primary": "#4052b6",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed": "#8899ff",
+                "on-secondary-fixed-variant": "#3e47a0",
+                "background": "#f4f6ff",
+                "on-error-container": "#510017",
+                "primary-container": "#8899ff",
+                "primary-dim": "#3346a9",
+                "tertiary-fixed": "#fe8ed3",
+                "secondary-fixed-dim": "#babfff",
+                "surface-container": "#dce9ff",
+                "on-error": "#ffefef",
+                "secondary": "#4953ac",
+                "on-secondary-container": "#343d96",
+                "surface-container-low": "#eaf1ff",
+                "on-tertiary-fixed-variant": "#6e1355",
+                "on-primary-container": "#00156e",
+                "on-secondary-fixed": "#1f2882",
+                "outline-variant": "#a0aec5",
+                "inverse-surface": "#010f20",
+                "on-background": "#212f42",
+                "tertiary-fixed-dim": "#ee81c5",
+                "surface-variant": "#c9deff",
+                "surface-container-highest": "#c9deff"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .perspective-card {
+            background-color: #c9deff; /* surface_container_highest */
+            border-left: 2px solid #963777; /* tertiary */
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #4052b6 0%, #3346a9 100%);
+        }
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased overflow-hidden">
+<!-- Split Screen Layout -->
+<main class="flex min-h-screen">
+<!-- Left Side: Auth Form Container -->
+<section class="w-full lg:w-[45%] flex flex-col justify-center px-8 sm:px-12 lg:px-24 bg-surface z-10">
+<!-- Branding (From Shared Components JSON Logic) -->
+<div class="mb-12">
+<span class="text-2xl font-black text-slate-900 tracking-tighter font-headline">Editorial Intelligence</span>
+</div>
+<div class="max-w-md w-full mx-auto lg:mx-0">
+<!-- Header -->
+<div class="mb-8">
+<h1 class="text-3xl font-extrabold font-headline tracking-tight text-on-surface mb-2">Welcome Back</h1>
+<p class="text-on-surface-variant font-medium">Please enter your details to access your intelligence dashboard.</p>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<button class="flex items-center justify-center gap-3 px-4 py-3 bg-surface-container-lowest border border-outline-variant/15 rounded-lg font-semibold text-sm hover:bg-surface-container-low transition-colors duration-200">
+<img alt="Google" class="w-5 h-5" data-alt="Google company logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYJ0sscKrdGLWyxrAgtSjInRScsuDi8MHA21pbzDBKOBCZ37gcLuSLS3i7BVMgAxHtv2cDV8yEmu2gI7DwjhgIVOZr4whqJRS8rMA-ZSRcDE60ab55MzrtuvZ4ZPSRTo5NWfhDpVuEkMUwB_rCGLYNLI7EeGPIOjR5wrIezUakXGvXobGIyd_p00PXNTAwvwRYRAd8zCRRtY5KY7zIhm5Aqn1YPh5OA_069U4MdFdOkRswRgA6PYjE5JpRhr2zvwgI995QcTjmILU"/>
+<span>Google</span>
+</button>
+<button class="flex items-center justify-center gap-3 px-4 py-3 bg-surface-container-lowest border border-outline-variant/15 rounded-lg font-semibold text-sm hover:bg-surface-container-low transition-colors duration-200">
+<img alt="GitHub" class="w-5 h-5" data-alt="GitHub octocat brand logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVfuf_pXtOBLM__ijH7nzwFNTYMJobkp8ISnSJM2TaIF4Pyw0zRs6Am8F75TQisYVe_A8AMOnbFE_dmmbdAYWomNIqopgorRmSHxDNb6N13h555eIcDr2RlaST15JPpQtR9NVVYz-e58sHaVUc3oT_GRDWyiI6_QXWy_zjD__KZ3wzJqZ96zBFnSjRgqwmV7231gN26-HTLDIruG6flSnENEJCagOz9ReYe8OZUdv2ts7LA3mBs7hgXCT0Xmbd7BX7LTdTuVEIBFQ"/>
+<span>GitHub</span>
+</button>
+</div>
+<div class="relative mb-8">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-outline-variant/15"></div>
+</div>
+<div class="relative flex justify-center text-xs uppercase">
+<span class="bg-surface px-4 text-on-surface-variant font-bold tracking-widest">Or continue with</span>
+</div>
+</div>
+<!-- Auth Form -->
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-bold text-on-surface mb-2" for="email">Email Address</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/15 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-on-surface-variant/50" id="email" placeholder="name@company.com" type="email"/>
+</div>
+<div>
+<div class="flex justify-between items-center mb-2">
+<label class="block text-sm font-bold text-on-surface" for="password">Password</label>
+<a class="text-xs font-bold text-primary hover:text-primary-dim transition-colors" href="#">Forgot Password?</a>
+</div>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/15 rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-on-surface-variant/50" id="password" placeholder="••••••••" type="password"/>
+</div>
+<div class="flex items-center">
+<input class="w-4 h-4 text-primary border-outline-variant/15 rounded focus:ring-primary" id="remember" type="checkbox"/>
+<label class="ml-2 block text-sm font-medium text-on-surface-variant" for="remember">Keep me signed in</label>
+</div>
+<button class="w-full brand-gradient text-on-primary py-4 rounded-lg font-bold text-base shadow-lg shadow-primary/20 hover:scale-[0.98] transition-transform duration-150" type="submit">
+                        Sign In to Dashboard
+                    </button>
+</form>
+<!-- Toggle -->
+<p class="mt-8 text-center lg:text-left text-sm text-on-surface-variant font-medium">
+                    Don't have an account yet? 
+                    <a class="text-primary font-bold hover:underline" href="#">Create an account</a>
+</p>
+</div>
+<!-- Simple Footer -->
+<footer class="mt-auto py-8">
+<p class="text-xs text-on-surface-variant/60 font-medium">© 2024 Editorial Intelligence. All rights reserved.</p>
+</footer>
+</section>
+<!-- Right Side: Visual/Branding -->
+<section class="hidden lg:flex w-[55%] bg-surface-container relative overflow-hidden items-center justify-center">
+<!-- Decorative Elements -->
+<div class="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-[-5%] left-[-5%] w-[400px] h-[400px] bg-tertiary/10 rounded-full blur-[80px]"></div>
+<div class="relative z-10 px-20">
+<!-- Main Product Illustration / Visual -->
+<div class="glass-panel p-10 rounded-2xl shadow-2xl border border-white/20 max-w-2xl">
+<div class="mb-8 flex items-center gap-4">
+<div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<div>
+<h3 class="text-xl font-extrabold font-headline text-on-surface">Curated Content Analytics</h3>
+<p class="text-sm text-on-surface-variant font-medium">Real-time sentiment and editorial reach.</p>
+</div>
+</div>
+<!-- Bento-style data visual placeholder -->
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 h-48 bg-surface-container-lowest/50 rounded-xl overflow-hidden relative">
+<img alt="Data Visualization" class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="Abstract colorful data visualization chart dashboard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPtrpcEakLkm2mw5G3aBJeNFO77ls_g-zBsEbYEJ7bAOR0qBT0wGqZg1WpEd_FRz612n4xVkvTzQUddDn5Fb9RYe3fLLRd_FyinTfjbdGkub5t3G7Vi4OGEhOiH4KmnLU9pY9KKsLl-x2_B4puBor70sPOpn_xHM69khUc1LXwqvo8uLnO1w3XPwAmZGvv3W_AAmOxF_zMM_4C_8uZhXdt-J0B7sUPV5B91pMHq8xaGh5w9zDJd4ViOJapNufI-oKDURekKy3QYoE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<div class="h-2 w-3/4 bg-primary/20 rounded-full mb-2"></div>
+<div class="h-2 w-1/2 bg-primary/10 rounded-full"></div>
+</div>
+</div>
+<div class="h-32 perspective-card p-4 flex flex-col justify-end">
+<span class="text-2xl font-black font-headline text-tertiary">98%</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-tertiary-dim">Accuracy Rate</span>
+</div>
+<div class="h-32 bg-secondary-container/30 rounded-xl p-4 flex flex-col justify-end">
+<span class="text-2xl font-black font-headline text-on-secondary-container">1.2M</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-secondary-container">Signals/Hour</span>
+</div>
+</div>
+</div>
+<!-- Testimonial/Trust Moment -->
+<div class="mt-12 max-w-lg">
+<p class="text-lg font-headline font-bold text-on-surface leading-tight italic">
+                        "The most sophisticated editorial platform we've integrated into our newsroom workflow in a decade."
+                    </p>
+<div class="mt-4 flex items-center gap-3">
+<img alt="User Avatar" class="w-10 h-10 rounded-full border-2 border-surface-container-lowest" data-alt="Professional male portrait for testimonial" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8D3d5BoI_QjNezzLEC0WKYtWM7yN6GcvyDiF0OtcCFDYf80FQzQ_t3lHJCrAedBMg_O6hg578cAjBTxhB6jYCBEl1Xq6RXuKMYeYf8T0g8PN1NC4v6-Jq_7Kkr6KALJvNb-_lEghj1Pz-qIeZWH24KXOmji5IgCLxeGKoPaUBQObSN51ddekJR7gpZzXofu-_URPhbULo7tjF0wG2x_9jPidy2k3yA40oPl41X1ooxF0zU5JKMVegjKmTbYFTbwdaQK3NbunG_EA"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Alexander Vance</p>
+<p class="text-xs text-on-surface-variant">Chief Editor, Global Times</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Texture Layer -->
+<div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: radial-gradient(#4052b6 1px, transparent 1px); background-size: 32px 32px;"></div>
+</section>
+</main>
+</body></html>

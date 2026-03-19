@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Intelligence | The Future of Content Curation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-primary": "#8596ff",
+                        "error-container": "#f74b6d",
+                        "on-primary": "#f3f1ff",
+                        "on-surface": "#212f42",
+                        "secondary-container": "#cbceff",
+                        "on-primary-fixed-variant": "#001b86",
+                        "error": "#b41340",
+                        "secondary-dim": "#3d469f",
+                        "on-surface-variant": "#4e5c71",
+                        "tertiary": "#963777",
+                        "error-dim": "#a70138",
+                        "surface-tint": "#4052b6",
+                        "tertiary-container": "#fe8ed3",
+                        "surface-dim": "#bfd6f9",
+                        "inverse-on-surface": "#8f9eb4",
+                        "on-tertiary": "#ffeef4",
+                        "outline": "#6a788d",
+                        "surface": "#f4f6ff",
+                        "surface-container-high": "#d3e4ff",
+                        "secondary-fixed": "#cbceff",
+                        "on-tertiary-fixed": "#3a002b",
+                        "primary-fixed-dim": "#7a8cf3",
+                        "on-secondary": "#f3f1ff",
+                        "on-tertiary-container": "#63054b",
+                        "tertiary-dim": "#872b6a",
+                        "surface-bright": "#f4f6ff",
+                        "on-primary-fixed": "#000000",
+                        "primary": "#4052b6",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#8899ff",
+                        "on-secondary-fixed-variant": "#3e47a0",
+                        "background": "#f4f6ff",
+                        "on-error-container": "#510017",
+                        "primary-container": "#8899ff",
+                        "primary-dim": "#3346a9",
+                        "tertiary-fixed": "#fe8ed3",
+                        "secondary-fixed-dim": "#babfff",
+                        "surface-container": "#dce9ff",
+                        "on-error": "#ffefef",
+                        "secondary": "#4953ac",
+                        "on-secondary-container": "#343d96",
+                        "surface-container-low": "#eaf1ff",
+                        "on-tertiary-fixed-variant": "#6e1355",
+                        "on-primary-container": "#00156e",
+                        "on-secondary-fixed": "#1f2882",
+                        "outline-variant": "#a0aec5",
+                        "inverse-surface": "#010f20",
+                        "on-background": "#212f42",
+                        "tertiary-fixed-dim": "#ee81c5",
+                        "surface-variant": "#c9deff",
+                        "surface-container-highest": "#c9deff"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 glass-nav shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] h-20">
+<div class="flex justify-between items-center px-8 h-full w-full max-w-screen-2xl mx-auto font-['Plus_Jakarta_Sans'] antialiased tracking-tight">
+<div class="text-2xl font-black text-slate-900 tracking-tighter">
+                Editorial Intelligence
+            </div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600 py-1 transition-colors duration-200" href="#">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Resources</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Company</a>
+</nav>
+<div class="flex items-center space-x-6">
+<div class="flex items-center space-x-4">
+<button class="p-2 text-slate-600 hover:text-indigo-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="p-2 text-slate-600 hover:text-indigo-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+<div class="h-10 w-10 rounded-full bg-surface-container-high overflow-hidden border border-outline-variant/20">
+<img alt="User profile" data-alt="Close up professional headshot of a person" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYbANWl1gNVMaPGrYhgUw8dE7o3OMI8flPPEreu39kPuOEEzLbjkL9FwUJEuQWG6y19ICywtnpHgOonWUr1KDene-VQcRHB9tIPJRRiq9ZFNk5-r9WGwkdrdOlTMSLcPQFFGy-wxWRrieXFjJIoBmalbg9V68b5dlW_bJdqOwJvbhjqyEeOU-1HfYUfIx1QXID_hho4uZ8YCj0Vi0uQ77X118A0uZ6lo5WkTO7eB53SWVj9yBLsywegIpNXfakYF16zHH9o7W-th8"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative w-full bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 py-24 md:py-32 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container text-xs font-bold tracking-widest uppercase">
+                        Editorial Insight
+                    </div>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-inverse-surface leading-[1.1]">
+                        The Renaissance of <span class="text-primary italic">Digital Intent</span>
+</h1>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary">
+<img alt="Author" data-alt="Portrait of a female writer with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU8Xq1MgWXeooXXzWn1JzfqcaPUaYIKMoc0gzwjAdWISg-yUASZCUd0_TcN9UHj-gr88eWaE75v0cCpTldulVzdb4rlS3uANyIiOM12QrQcgwIHGL0eb4_snN-6LLmuDbjLc6pVFfRg1a89OeOZtX35LEAUEB9PPvV8RpZ0pS90m6NcZYfWJbkt-kFkAKOgV0BvLMYHtRilC3GqU7M7MGOAlHnoDvGmQQWeRlz8pJknxGsNGjV-QDz1QefuVFqw7fLx2N_E-z-Uh4"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Elena Von Strauss</p>
+<p class="text-sm text-on-surface-variant">Senior Design Ethicist • 12 min read</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="rounded-2xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Featured Image" class="w-full aspect-square object-cover" data-alt="Retro computer aesthetic with soft blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxUxGO1KoJTJT4BqBKnMzcM7HG56miMIsgtMjUo0Hkj5j630QrjowfCuEBfItV07akX-78dg0UPW25o_vsTi0KuhJxWp6LyoO5QOYwwpq0PIPf9b24UZ2V9sp7M1y3ohqja7kDby-7G88v4_RVTLZcxOIywPq_qfEz3UfEAB4-3BrNt_IopQ_2Vt2GwwDnPCC4cwDy9ozneIZQBEnDJLpxUm1vv7JbXuKyYq_PU4Cgxu-P05M2NT-YOYxgHcclzP-m9eJsipMkgsA"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-xl shadow-lg border border-outline-variant/10 max-w-[200px]">
+<p class="text-xs font-bold text-primary mb-1">KEY TAKEAWAY</p>
+<p class="text-sm font-medium leading-snug">Human curation is the ultimate luxury in an automated world.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Article Content -->
+<div class="max-w-7xl mx-auto px-8 py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Main Content -->
+<article class="lg:col-span-8">
+<div class="prose prose-lg max-w-none text-on-surface-variant font-body leading-relaxed space-y-8">
+<p class="text-xl font-medium text-on-surface leading-relaxed">
+                            In an era defined by the sheer velocity of information, we have mistaken volume for value. The digital landscape has become a cacophony of algorithms fighting for fractional seconds of our attention.
+                        </p>
+<p>
+                            As we navigate this complex ecosystem, a new paradigm is emerging: The Digital Curator. It is no longer enough to simply deliver content; we must curate meaning. This requires a departure from the "feed" and a return to the "gallery." 
+                        </p>
+<!-- Pull Quote -->
+<div class="relative py-12 px-8 my-12 bg-surface-container border-l-4 border-tertiary rounded-r-2xl">
+<span class="material-symbols-outlined absolute top-4 left-4 text-tertiary opacity-20 text-6xl" data-icon="format_quote">format_quote</span>
+<blockquote class="text-3xl font-headline font-bold text-inverse-surface tracking-tight leading-tight italic">
+                                "The ultimate expression of intelligence is not the ability to process data, but the wisdom to discard it."
+                            </blockquote>
+</div>
+<h2 class="text-3xl font-extrabold text-inverse-surface tracking-tight mt-12 mb-6">The Tonal Architecture of Choice</h2>
+<p>
+                            Designers often fall into the trap of uniformity. Standard grids, predictable padding, and safe color palettes create a "commodity SaaS" aesthetic that numbs the user. To truly engage, we must introduce intentional asymmetry and tonal depth.
+                        </p>
+<div class="grid grid-cols-2 gap-6 my-12">
+<div class="rounded-xl overflow-hidden aspect-[4/3]">
+<img alt="Detail 1" class="w-full h-full object-cover" data-alt="Minimalist lamp against a clean blue wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7sNHRRcBQ3xUU_imOmLcL9ZGrhzTiqFsunGx1OVF2Je8saQFYcQeygiqp_R2uXYepflBOslZbI0bw37-cziweLKSv0QNDOca_4-eSsVbosA12gwoOskRkKOhu14L_jgaJB3SrBeTR1tDnwiNqqDUZLWd2VQnzSi8e6fgbXGK5Vz2NstTu0qfqUrYoR3GI6DzDGOYZokjTlXYwqihGH60MkqOZuJDeca7I79dONn3jF8bVdm9UrNwpQ6VmoqNtRGdpK4f9zo9wLXc"/>
+</div>
+<div class="rounded-xl overflow-hidden aspect-[4/3] mt-8">
+<img alt="Detail 2" class="w-full h-full object-cover" data-alt="Abstract architectural lines and shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_rQ_ff-sg-slg5tPK1OknRg71HopqEZfarIFzURMAXacPdEdRrqaE28aHcGLaZ7UqaFzLiSZCs-kotWei1lZEYTh2bLK3bIDaaNunVNHyV9WDCXFIinmhxwLS1l63TFK_tRAYJQVFKMUr3eWsXd9AIKd4ZzvL_DmzTeHIEcmFS3cnVPYLyPai5elgHVkitHivqfyleRsAqlsOlnK9byZ4keU_2NmhdIqcsuDNXYZTDWdovsxLnLInrbsQDp32MOHwA_wkq5-SPSc"/>
+</div>
+</div>
+<p>
+                            By utilizing background shifts instead of rigid borders, we create a workspace that feels like a physical environment. A sidebar shouldn't just be separated by a line; it should sit on a different plane of existence.
+                        </p>
+<!-- Insight Card -->
+<div class="bg-surface-container-highest p-8 rounded-2xl border-l-2 border-tertiary my-16 shadow-sm">
+<div class="flex items-center space-x-2 text-tertiary mb-4">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-sm font-bold tracking-widest uppercase">Perspective Insight</span>
+</div>
+<h3 class="text-xl font-bold text-inverse-surface mb-2">The AI Paradox</h3>
+<p class="text-on-surface-variant">While AI can generate a thousand variations, it lacks the 'soul' to select the one that moves a human heart. This is where Editorial Intelligence bridges the gap.</p>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="mt-24 p-12 rounded-3xl bg-inverse-surface text-surface text-center overflow-hidden relative">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<h2 class="text-4xl font-extrabold mb-6 relative z-10">Experience the Editorial Edge.</h2>
+<p class="text-on-surface-variant text-lg mb-10 max-w-xl mx-auto opacity-80 relative z-10">Join 15,000+ creators and strategists receiving our weekly curated intelligence briefing.</p>
+<div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4 relative z-10">
+<button class="px-8 py-4 bg-gradient-to-br from-primary to-primary-dim text-on-primary font-bold rounded-lg shadow-lg hover:scale-105 transition-transform">
+                                Subscribe to Newsletter
+                            </button>
+<button class="px-8 py-4 bg-surface/10 hover:bg-surface/20 text-surface font-bold rounded-lg transition-colors">
+                                View Previous Issues
+                            </button>
+</div>
+</div>
+<!-- Comments Section -->
+<section class="mt-24 border-t border-outline-variant/10 pt-16">
+<div class="flex justify-between items-center mb-12">
+<h3 class="text-2xl font-bold text-inverse-surface">Discussion (3)</h3>
+<button class="text-primary font-bold hover:underline">Add yours</button>
+</div>
+<div class="space-y-10">
+<div class="flex space-x-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-high shrink-0">
+<img class="rounded-full" data-alt="Headshot of a smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVSGG7RVicjC-_T98vXsUr4by7Hy85vCN-8ZhvTOgEPVuqZ0dqR09opkak2dfZZcB0cqCTqcjqD2w2bJf2PiSuxN3FrhLQ-Ex3MB3c-hTUp0iSJ57ZHm7LU7qrGbhSDAhGj4dR01HI2z2MqZLZlVwmg1u8yTYe80nH561YJ9F1fTsmssRzJ_lP1zU9g8l0nNvbJobQBRacab9ZMqSo5smIKTG-XDnBPqAbvLJEcQ6LgQNSN3OO00ULbPqYoiid0J3aXw5uIQVGD5w"/>
+</div>
+<div>
+<div class="flex items-center space-x-2 mb-1">
+<span class="font-bold text-on-surface">Marcus Thorne</span>
+<span class="text-xs text-on-surface-variant">2 hours ago</span>
+</div>
+<p class="text-on-surface-variant">The point about asymmetry resonated deeply. We've optimized the joy out of the web with overly rigid design systems.</p>
+</div>
+</div>
+</div>
+</section>
+</article>
+<!-- Sidebar -->
+<aside class="lg:col-span-4 space-y-12">
+<!-- Related Articles -->
+<div class="bg-surface-container-low p-8 rounded-2xl">
+<h4 class="text-lg font-bold text-inverse-surface mb-6 flex items-center">
+<span class="material-symbols-outlined mr-2 text-primary" data-icon="book">book</span>
+                            Continue Reading
+                        </h4>
+<div class="space-y-8">
+<a class="group block" href="#">
+<p class="text-xs font-bold text-tertiary mb-1 uppercase tracking-wider">Culture</p>
+<h5 class="font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">The Architecture of Silence in Interface Design</h5>
+<p class="text-sm text-on-surface-variant mt-2">4 min read</p>
+</a>
+<a class="group block" href="#">
+<p class="text-xs font-bold text-tertiary mb-1 uppercase tracking-wider">Technology</p>
+<h5 class="font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">Beyond the Prompt: AI's Semantic Limitations</h5>
+<p class="text-sm text-on-surface-variant mt-2">7 min read</p>
+</a>
+</div>
+</div>
+<!-- Social Share -->
+<div class="flex flex-col items-center space-y-4 py-8 bg-surface-container rounded-2xl">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Share this Insight</p>
+<div class="flex space-x-4">
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all shadow-sm">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all shadow-sm">
+<span class="material-symbols-outlined" data-icon="content_copy">content_copy</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all shadow-sm">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</button>
+</div>
+</div>
+<!-- Newsletter Sidebar Card -->
+<div class="p-8 rounded-2xl bg-primary text-on-primary shadow-xl">
+<h4 class="text-xl font-bold mb-4 leading-tight">Weekly Editorial in your inbox.</h4>
+<input class="w-full bg-white/10 border border-white/20 rounded-lg px-4 py-3 text-white placeholder:text-white/60 focus:outline-none focus:ring-2 focus:ring-white/40 mb-4 transition-all" placeholder="email@address.com" type="email"/>
+<button class="w-full py-3 bg-white text-primary font-bold rounded-lg hover:bg-surface-container transition-colors">
+                            Sign Up
+                        </button>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-100 bg-white pt-20 pb-12">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="space-y-6">
+<div class="text-xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</div>
+<p class="text-sm text-slate-500 font-['Inter'] leading-relaxed">
+                        Redefining how information is curated, processed, and understood through the lens of human intent.
+                    </p>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Solutions</h5>
+<ul class="space-y-4 text-sm text-slate-500 font-medium">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Content Analysis</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Curated Feeds</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Market Intel</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Company</h5>
+<ul class="space-y-4 text-sm text-slate-500 font-medium">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Press Kit</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Legal</h5>
+<ul class="space-y-4 text-sm text-slate-500 font-medium">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Cookie Settings</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-50 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+<p class="text-sm text-slate-500">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex space-x-6">
+<a class="text-slate-400 hover:text-indigo-600 transition-colors" href="#"><span class="material-symbols-outlined" data-icon="language">language</span></a>
+<a class="text-slate-400 hover:text-indigo-600 transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

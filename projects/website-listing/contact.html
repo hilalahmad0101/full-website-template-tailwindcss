@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - Editorial Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "inverse-primary": "#8596ff",
+                "error-container": "#f74b6d",
+                "on-primary": "#f3f1ff",
+                "on-surface": "#212f42",
+                "secondary-container": "#cbceff",
+                "on-primary-fixed-variant": "#001b86",
+                "error": "#b41340",
+                "secondary-dim": "#3d469f",
+                "on-surface-variant": "#4e5c71",
+                "tertiary": "#963777",
+                "error-dim": "#a70138",
+                "surface-tint": "#4052b6",
+                "tertiary-container": "#fe8ed3",
+                "surface-dim": "#bfd6f9",
+                "inverse-on-surface": "#8f9eb4",
+                "on-tertiary": "#ffeef4",
+                "outline": "#6a788d",
+                "surface": "#f4f6ff",
+                "surface-container-high": "#d3e4ff",
+                "secondary-fixed": "#cbceff",
+                "on-tertiary-fixed": "#3a002b",
+                "primary-fixed-dim": "#7a8cf3",
+                "on-secondary": "#f3f1ff",
+                "on-tertiary-container": "#63054b",
+                "tertiary-dim": "#872b6a",
+                "surface-bright": "#f4f6ff",
+                "on-primary-fixed": "#000000",
+                "primary": "#4052b6",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed": "#8899ff",
+                "on-secondary-fixed-variant": "#3e47a0",
+                "background": "#f4f6ff",
+                "on-error-container": "#510017",
+                "primary-container": "#8899ff",
+                "primary-dim": "#3346a9",
+                "tertiary-fixed": "#fe8ed3",
+                "secondary-fixed-dim": "#babfff",
+                "surface-container": "#dce9ff",
+                "on-error": "#ffefef",
+                "secondary": "#4953ac",
+                "on-secondary-container": "#343d96",
+                "surface-container-low": "#eaf1ff",
+                "on-tertiary-fixed-variant": "#6e1355",
+                "on-primary-container": "#00156e",
+                "on-secondary-fixed": "#1f2882",
+                "outline-variant": "#a0aec5",
+                "inverse-surface": "#010f20",
+                "on-background": "#212f42",
+                "tertiary-fixed-dim": "#ee81c5",
+                "surface-variant": "#c9deff",
+                "surface-container-highest": "#c9deff"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .editorial-gradient {
+            background: linear-gradient(135deg, #4052b6 0%, #3346a9 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] font-headline antialiased tracking-tight">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Resources</a>
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600" href="#">Company</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-4">
+<button class="p-2 text-slate-600 hover:text-indigo-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="p-2 text-slate-600 hover:text-indigo-600 transition-colors">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+<div class="h-8 w-px bg-slate-200 mx-2"></div>
+<button class="text-slate-600 font-medium hover:text-indigo-600 transition-colors">Login</button>
+<button class="editorial-gradient text-on-primary px-6 py-2.5 rounded-lg font-semibold shadow-sm active:scale-95 transition-all duration-150">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-24 pb-32">
+<div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-surface-container-low rounded-bl-[120px]"></div>
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container text-xs font-bold tracking-widest uppercase mb-6">Contact Us</span>
+<h1 class="font-headline text-6xl font-extrabold text-on-surface tracking-tighter mb-8 leading-[1.1]">
+                        Get in Touch
+                    </h1>
+<p class="text-xl text-on-surface-variant max-w-lg mb-12 leading-relaxed">
+                        Whether you're curious about features, pricing, or need technical assistance, our teams are ready to help you navigate the intelligence era.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<div class="flex-1 p-6 rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary mb-4" data-icon="support_agent">support_agent</span>
+<h3 class="font-headline font-bold text-on-surface mb-2">Support Team</h3>
+<p class="text-sm mb-4">Technical help and existing customer queries.</p>
+<a class="text-primary font-bold inline-flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                                Contact Support <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="flex-1 p-6 rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/10">
+<span class="material-symbols-outlined text-tertiary mb-4" data-icon="payments">payments</span>
+<h3 class="font-headline font-bold text-on-surface mb-2">Sales Team</h3>
+<p class="text-sm mb-4">Explore plans and custom enterprise solutions.</p>
+<a class="text-tertiary font-bold inline-flex items-center gap-2 hover:gap-3 transition-all" href="#">
+                                Talk to Sales <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square bg-surface-container-highest rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Modern office collaborative workspace" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700" data-alt="People working together in modern editorial office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDm9w82u2cUqcdrDOiwXCQZs6eL_QLAn2JcDRd1u63fob2Me4PYUoe7hcA5mm2bG5ZxV4uw_xFskmWbhGx3tf1Jzs39xdYdxGtRjZKtduKccytaSb_FH3ckUe2GWVpj9WwGmP09ifIhTrfRowf9MTqVC3tLKgQi8bJ5_kgn9dkiu3A7E2ShydH2xSAnzJpeOLvN1-5iV1GQdG45xJ0P4FdRQfy7jyLZMPrkWCWtTvWdVi5vpSwXfRRaxFMuhHzeg_y628LtaCVAy8s"/>
+</div>
+<!-- Perspective Insight Accent -->
+<div class="absolute -bottom-10 -left-10 bg-surface-container-lowest p-8 rounded-xl shadow-xl max-w-xs border-l-[3px] border-tertiary">
+<p class="italic text-on-surface font-headline font-medium leading-relaxed">
+                            "The responsiveness of their editorial support team is unparalleled in the SaaS world."
+                        </p>
+<div class="mt-4 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-slate-200">
+<img alt="Testimonial Author" class="w-full h-full object-cover rounded-full" data-alt="Profile photo of a professional man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwDvJgonT4H2cW9q6HiBjXTd3Z_4PuLb3mRi_oIAr96WBUfwl_QVp1CbmAHg8EB3G7OJnH2WDSd1FFB_Llx3QPFaXu8g4pTteiMcJ5RCgf9DPMtYSg1btEV32KTNoCDDST00_AErmC7IJ04w39fKTkBptwqscBX8XyqDcNNaoEiAE2HCYDOxz-2_3RpnEhY5T2SsTq5YQFmFRu3wME1HE9PAV4PSyxxAT3pM4aRYyCA-BNhnBAogdHQREDjDIJMhO1wygfvZ2L3mg"/>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface">James Aris</p>
+<p class="text-[10px] text-on-surface-variant">Editor in Chief, Global News</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Multi-column Form & Locations -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Contact Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-10 lg:p-16 rounded-[2rem] shadow-sm">
+<h2 class="font-headline text-3xl font-extrabold text-on-surface mb-8">Send us a message</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface" for="first_name">First Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all outline-none" id="first_name" placeholder="John" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface" for="last_name">Last Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all outline-none" id="last_name" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface" for="email">Work Email</label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all outline-none" id="email" placeholder="john@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface" for="subject">How can we help?</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all outline-none appearance-none" id="subject">
+<option>Select an option</option>
+<option>Sales Inquiry</option>
+<option>Technical Support</option>
+<option>Partnership Opportunities</option>
+<option>General Feedback</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-on-surface" for="message">Message</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all outline-none resize-none" id="message" placeholder="Tell us more about your needs..." rows="5"></textarea>
+</div>
+<button class="w-full editorial-gradient text-on-primary py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/20 hover:shadow-xl transition-all active:scale-[0.98]" type="submit">
+                                Send Message
+                            </button>
+<p class="text-[10px] text-center text-on-surface-variant/60 mt-4">
+                                By clicking submit, you agree to our <a class="underline" href="#">Privacy Policy</a> and <a class="underline" href="#">Terms of Service</a>.
+                            </p>
+</form>
+</div>
+<!-- Info & Locations Grid -->
+<div class="lg:col-span-5 space-y-12">
+<div>
+<h3 class="font-headline text-2xl font-extrabold text-on-surface mb-8">Global Offices</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
+<!-- London -->
+<div class="flex gap-5">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">London HQ</h4>
+<p class="text-sm leading-relaxed">124 Savile Row, Mayfair<br/>London W1S 3PR, UK</p>
+<p class="text-sm font-semibold text-primary mt-2">+44 (0) 20 7946 0123</p>
+</div>
+</div>
+<!-- New York -->
+<div class="flex gap-5">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">New York Studio</h4>
+<p class="text-sm leading-relaxed">250 Hudson Street<br/>New York, NY 10013, USA</p>
+<p class="text-sm font-semibold text-primary mt-2">+1 (212) 555-0198</p>
+</div>
+</div>
+<!-- Singapore -->
+<div class="flex gap-5">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Singapore Hub</h4>
+<p class="text-sm leading-relaxed">71 Robinson Road<br/>Singapore 068895</p>
+<p class="text-sm font-semibold text-primary mt-2">+65 6789 0123</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-8 rounded-2xl bg-surface-container-highest/50 border border-outline-variant/20">
+<h4 class="font-headline font-bold text-on-surface mb-4">Direct Communication</h4>
+<div class="space-y-4">
+<a class="flex items-center gap-4 group" href="mailto:hello@editorialintel.com">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="mail">mail</span>
+<span class="text-sm font-medium">hello@editorialintel.com</span>
+</a>
+<a class="flex items-center gap-4 group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="chat">chat</span>
+<span class="text-sm font-medium">Live Chat (Mon-Fri, 9am - 6pm GMT)</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="h-[500px] relative w-full overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-high flex items-center justify-center">
+<!-- Stylized Map Placeholder -->
+<div class="w-full h-full opacity-40 grayscale pointer-events-none">
+<img alt="Stylized world map" class="w-full h-full object-cover" data-alt="Monochrome stylized digital world map pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdQcJA3VoAHfJ9MPNJaeLuo8sSO59Od97w0CnO8HonXQhjp-7vzTn-MiZnYfq80ajBk_2EklPTHT9PRZ3shgJ1ItiFUN00OKHbDNYhOXK-6JnGf1uNYWfsoEXUq-1p9BSgCT1AE_QKQW51ckJgPVQJp87acsNDi1yaWyrPnAjesrVP8JV23Gk3GmC5BYmCGZXB2JAEdfYTJSxA2q7ipYRG-hEQZP1m0yfdLhnF5OzTZ1WpleRbZPAGYxnG8q4ahmUjtUcG08Jj5yY"/>
+</div>
+<!-- Location Pins Overlay -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="relative w-full h-full max-w-7xl mx-auto">
+<div class="absolute top-1/3 left-1/4 group cursor-pointer">
+<div class="w-4 h-4 bg-primary rounded-full animate-ping absolute opacity-75"></div>
+<div class="w-4 h-4 bg-primary rounded-full relative shadow-lg"></div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] py-1 px-3 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">New York HQ</div>
+</div>
+<div class="absolute top-1/4 right-1/3 group cursor-pointer">
+<div class="w-4 h-4 bg-primary rounded-full relative shadow-lg"></div>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-on-surface text-surface text-[10px] py-1 px-3 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">London Studio</div>
+</div>
+</div>
+</div>
+<!-- Float Card over Map -->
+<div class="absolute top-12 left-1/2 -translate-x-1/2 md:left-24 md:translate-x-0 bg-white/80 backdrop-blur-md p-6 rounded-2xl shadow-2xl border border-white/40 max-w-xs">
+<h3 class="font-headline font-bold text-on-surface mb-2">Visiting us?</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">Our HQ is located in the heart of London. Please schedule a meeting in advance to ensure the right team member is available.</p>
+<button class="mt-4 w-full bg-on-surface text-white py-2 rounded-lg text-xs font-bold">Get Directions</button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-4xl mx-auto text-center px-8">
+<div class="w-20 h-20 bg-primary-container rounded-3xl flex items-center justify-center mx-auto mb-8 shadow-inner">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" data-icon="help_center">help_center</span>
+</div>
+<h2 class="font-headline text-4xl font-extrabold text-on-surface mb-6 tracking-tight">Need an answer right now?</h2>
+<p class="text-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                    Browse our comprehensive documentation and help guides. Most questions about setup and management are already answered there.
+                </p>
+<a class="inline-flex items-center gap-3 bg-white text-primary border-2 border-primary-container px-8 py-4 rounded-xl font-extrabold hover:bg-primary-container/20 transition-all group" href="#">
+                    Visit Help Center 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-100 bg-white font-body text-sm text-slate-500">
+<div class="max-w-7xl mx-auto py-16 px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-6">
+<span class="text-xl font-black text-slate-900">Editorial Intelligence</span>
+<p class="leading-relaxed">Precision curation for modern enterprises. Powered by advanced editorial logic.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="groups">groups</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6 uppercase tracking-wider text-xs">Product</h4>
+<ul class="space-y-4">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Analytics Engine</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Content Workflow</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Integrations</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">API Docs</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6 uppercase tracking-wider text-xs">Resources</h4>
+<ul class="space-y-4">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Whitepapers</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Case Studies</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Help Center</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6 uppercase tracking-wider text-xs">Company</h4>
+<ul class="space-y-4">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p>© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-slate-900 transition-colors" href="#">Status</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Security</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</footer>
+</body></html>

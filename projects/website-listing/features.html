@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Intelligence | Features Overview</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        .editorial-gradient {
+            background: linear-gradient(135deg, #4052b6 0%, #3346a9 100%);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] h-20 flex items-center">
+<div class="flex justify-between items-center px-8 w-full max-w-screen-2xl mx-auto font-['Plus_Jakarta_Sans'] antialiased tracking-tight">
+<div class="text-2xl font-black text-slate-900 tracking-tighter">
+                Editorial Intelligence
+            </div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600 transition-colors duration-200" href="#">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Resources</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Company</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center space-x-4 text-slate-600">
+<span class="material-symbols-outlined cursor-pointer hover:text-indigo-600 transition-colors">search</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-indigo-600 transition-colors">notifications</span>
+</div>
+<div class="flex items-center space-x-4">
+<button class="text-slate-600 font-semibold hover:text-indigo-600 transition-colors">Login</button>
+<button class="editorial-gradient text-on-primary px-6 py-2.5 rounded-lg font-bold shadow-lg shadow-primary/20 active:scale-95 transition-all">Get Started</button>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero: Summary of the platform's power -->
+<section class="relative py-24 md:py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold text-sm mb-6">
+                        Platform Features
+                    </span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tighter mb-8">
+                        The Operating System for <span class="text-primary italic">Modern Editorial</span> Teams.
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant leading-relaxed mb-12 max-w-2xl">
+                        A curated suite of tools designed to synchronize your creative vision with data-driven execution. Move from chaotic spreadsheets to a unified intelligence hub.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="editorial-gradient text-on-primary px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary/25 hover:-translate-y-1 transition-all">
+                            Explore Capabilities
+                        </button>
+<button class="bg-surface-container-lowest border border-outline-variant/20 px-8 py-4 rounded-xl font-bold text-lg text-on-surface hover:bg-surface-container-low transition-all">
+                            Watch the Overview
+                        </button>
+</div>
+</div>
+</div>
+<!-- Decorative background element -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<div class="absolute inset-0 bg-gradient-to-l from-primary to-transparent"></div>
+<img class="w-full h-full object-cover" data-alt="Abstract data visualization with flowing lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCBLqphicWga8qkLxFYLdhDU_LRTiXLNJclpddHMUWe99OE5OqE9fx3SH3pDort0FgyG3Wn4-Ef3HmM7nED8gKNtxTS9HxHAWE8_VzhXNMq_4eAtdtQpaeJ2xMhBtY4pvxMPnjmEMOgj3UNUPrb8TVa3wZ-qE7uMS6tsu6ek-fepd_eqVClL_Qub64p6cXK2xo4HYOcf4v_D7oQWDEGwiKuqJDt-f4fz5MR2La0WJRfRzrdgBAi89Xkp-VMZLmqooxIXjNQLbgw9k"/>
+</div>
+</section>
+<!-- Categories: Grouping features into silos -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<div class="w-14 h-14 rounded-2xl bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container text-3xl" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Creative Creation</h3>
+<p class="text-on-surface-variant leading-relaxed">Streamlined workflows for content ideation, drafting, and collaborative multi-media production without the friction of context switching.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> Smart Narrative Templates
+                            </li>
+<li class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> Real-time Collaborative Editor
+                            </li>
+</ul>
+</div>
+<div class="space-y-6">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-container text-3xl" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Precision Analytics</h3>
+<p class="text-on-surface-variant leading-relaxed">Deep-dive into performance metrics that matter. Understand audience behavior with our proprietary predictive engagement engine.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-tertiary text-lg">check_circle</span> Multi-channel Attribution
+                            </li>
+<li class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-tertiary text-lg">check_circle</span> Custom Insight Dashboards
+                            </li>
+</ul>
+</div>
+<div class="space-y-6">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Global Collaboration</h3>
+<p class="text-on-surface-variant leading-relaxed">Connect teams across time zones with centralized asset management and automated approval workflows built for scale.</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span> Role-based Access Control
+                            </li>
+<li class="flex items-center gap-3 text-sm font-semibold text-on-surface">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span> Automated Notifications
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Matrix: Bento Grid Layout -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface tracking-tight mb-4">The Feature Matrix</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto">Every tool you need to manage a world-class editorial operation, curated in one place.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Perspective Insight Card -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-highest p-8 rounded-2xl relative overflow-hidden group">
+<div class="absolute left-0 top-1/4 bottom-1/4 w-0.5 bg-tertiary"></div>
+<div class="relative z-10">
+<span class="text-xs font-bold tracking-widest uppercase text-tertiary mb-4 block">AI Powered</span>
+<h4 class="text-3xl font-headline font-extrabold text-on-surface mb-4">Semantic Content Strategy</h4>
+<p class="text-on-surface-variant mb-8 text-lg">Automatically cluster topics and identify content gaps using our neural network analysis of global search trends.</p>
+<img class="w-full h-48 object-cover rounded-xl shadow-lg group-hover:scale-105 transition-transform duration-500" data-alt="Futuristic digital network map representation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-TdO2JnaG0vwcF_ArGvI2Nk11sVPwYq8uWnzmIxgfy0QKe0uCt6YNW2srchcIHgvqKjNXyxf7dtSmZKY1L631I0GAS_QYiHYg6u33Aqiejk2QRINZVQjIqXuKUWmO4wX4grP2jkFY0GikzVCMnp-fIdz3_yMz1CAOCbfPacANfN6y6LK0Q9EZw6UcMgoMIdj2-PKXkApCls5rtm4WSBYOJ0TT6ezOMdtLM8jBX1LTPvPNsUndqcYL9Q3MU0TKSC2NFqAoJbJqdZE"/>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-2xl border border-outline-variant/10 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<h4 class="text-xl font-headline font-bold text-on-surface mb-2">Omnichannel Publishing</h4>
+<p class="text-on-surface-variant text-sm">Schedule and deploy content across 12+ platforms simultaneously with custom formatting.</p>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl">hub</span>
+</div>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">history</span>
+<div class="mt-8">
+<h4 class="font-headline font-bold text-on-surface">Version Control</h4>
+<p class="text-xs text-on-surface-variant mt-1">Infinite history with one-click restore.</p>
+</div>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl flex flex-col justify-between">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">translate</span>
+<div class="mt-8">
+<h4 class="font-headline font-bold text-on-surface">Localization</h4>
+<p class="text-xs text-on-surface-variant mt-1">Native integration for 45+ languages.</p>
+</div>
+</div>
+<div class="md:col-span-2 bg-inverse-surface p-8 rounded-2xl text-on-primary">
+<h4 class="text-2xl font-headline font-bold mb-4">Pro Visual Workspace</h4>
+<p class="opacity-70 text-sm mb-6">A dedicated area for designers and editors to collaborate on layouts in real-time without leaving the CMS.</p>
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-inverse-surface bg-slate-300">
+<img class="rounded-full" data-alt="User avatar 1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnTwUuHk67Al9cjTxIma1DY6rH-8csYGN5gE2aQBxtpEckKp2gKrR1MVWPh5ZwmqMD7QYkzazS_788g3fXLi-f0-KohNhCndpi4k5-nZV7yhUrxLCvBM41YNho8D7-X-Tde6XFHib31kQCIgnaAMFh0C1UCT9oCheU4kGwtuvbB6j1YiKn4cfVQmExrH9irXiaphoCKZ34q_QnzJIOROOs-rXbPIptoU1zTb5rQSfjDndtqxD8MhMVmoxaZq6jeXliMnvKA1EME3Q"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-inverse-surface bg-slate-400">
+<img class="rounded-full" data-alt="User avatar 2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM-Uw0KLMsDj433kELzGH7UAMrx33iFIZjwGkjoketQJX6Y27YtFvbgIqVbBH1koia69pDi-Cffk5AyRQu53rP_bGq-BLyUDRUV9m1CKTksv34DmbhtduJyyV7-gAAf_wvz3n9LYYX2oIq_fF8P_xK4z_kAxdCKnljke1S4rak9XUWc5CHglFUefeAbauMTUXtixTcjxqF5QmdLRr_Dh6broeSoRNefb5VgDVF_6spk5_6aoV3XsWeLAOLn4E-B0fp5uQrAwa-JgY"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-inverse-surface bg-primary flex items-center justify-center font-bold text-xs">+12</div>
+</div>
+</div>
+<div class="md:col-span-2 bg-primary-container/30 p-8 rounded-2xl border border-primary/10">
+<h4 class="text-xl font-headline font-bold text-on-surface mb-2">Automated Governance</h4>
+<p class="text-on-surface-variant text-sm mb-4">Ensure compliance with brand guidelines and legal requirements through automated check-lists.</p>
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%] rounded-full"></div>
+</div>
+<p class="text-[10px] font-bold text-primary mt-2 uppercase tracking-wider">Compliance Score: 85%</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Area: High-quality illustration for each feature set -->
+<section class="py-24 bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline text-4xl font-extrabold text-on-surface mb-6 leading-tight">The Content Command Center</h2>
+<p class="text-on-surface-variant text-lg mb-8 leading-relaxed">Our interface doesn't just display data—it contextualizes it. We use a proprietary "Tonal Architecture" to ensure the most important signals always reach your desk first.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-colors group">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">dashboard</span>
+</div>
+<div>
+<h5 class="font-bold text-on-surface">Integrated Planning</h5>
+<p class="text-xs text-on-surface-variant">Drag-and-drop editorial calendars across all teams.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-surface-container-low transition-colors group">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-tertiary group-hover:bg-tertiary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">monitoring</span>
+</div>
+<div>
+<h5 class="font-bold text-on-surface">Live Traffic Pulse</h5>
+<p class="text-xs text-on-surface-variant">Watch engagement happen in real-time across the world.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 relative">
+<div class="aspect-[4/3] rounded-3xl bg-surface-container-low shadow-2xl relative overflow-hidden group">
+<img class="w-full h-full object-cover p-4 rounded-3xl group-hover:scale-105 transition-transform duration-700" data-alt="Modern software dashboard with graphs and charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxS5FD05AmxP3Qbg0nVVNDmVb1jVn9g9gJ1yVM6aVAUUxeu9xkxL-VZCcM-b5ZBD0tnxiQ25UCk05ybNq42DKuwWeGzbXoPiR3kOGNCtgs59vmPnEtXU5jTvwEg3OwEiv2fj10jM3JyjABkzkSTqPohnkJkErxZdzHGCqb-tRfzLkFQnAy3prqGjdXwRdAioQPmKtkfw9yEi-KVHd3Bug8__OKkxHoPZLt1jfli0S7MANyW5jAArlWFiQBZZiRsBxevWZcqdPdcV8"/>
+<!-- Glass Overlay -->
+<div class="absolute bottom-8 right-8 w-64 bg-white/70 backdrop-blur-xl p-6 rounded-2xl shadow-xl border border-white/40">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-3 h-3 rounded-full bg-green-500 animate-pulse"></div>
+<span class="text-xs font-bold text-slate-900 uppercase">Live Update</span>
+</div>
+<div class="text-2xl font-black text-primary tracking-tighter">+24.5%</div>
+<div class="text-[10px] text-slate-500 font-bold">ENGAGEMENT UPLIFT TODAY</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparison Table: Platform vs Legacy -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-5xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline text-3xl font-extrabold text-on-surface mb-4">The New Standard</h2>
+<p class="text-on-surface-variant">Why leading editorial teams are leaving legacy stacks behind.</p>
+</div>
+<div class="overflow-hidden rounded-2xl bg-white shadow-sm border border-outline-variant/10">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-high/50 border-b border-outline-variant/10">
+<th class="p-6 font-headline font-bold text-on-surface">Core Capabilities</th>
+<th class="p-6 font-headline font-bold text-primary">Editorial Intelligence</th>
+<th class="p-6 font-headline font-bold text-on-surface-variant">Legacy Systems</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/5">
+<tr>
+<td class="p-6 font-semibold text-on-surface">Data Integration</td>
+<td class="p-6 text-primary">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined">bolt</span> Real-time, 150+ sources
+                                    </span>
+</td>
+<td class="p-6 text-on-surface-variant">Delayed, manual uploads</td>
+</tr>
+<tr class="bg-surface-container-low/20">
+<td class="p-6 font-semibold text-on-surface">Collaboration</td>
+<td class="p-6 text-primary">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined">group</span> Infinite participants
+                                    </span>
+</td>
+<td class="p-6 text-on-surface-variant">Siloed, seat-limited</td>
+</tr>
+<tr>
+<td class="p-6 font-semibold text-on-surface">AI Assistance</td>
+<td class="p-6 text-primary">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined">auto_awesome</span> Native, context-aware
+                                    </span>
+</td>
+<td class="p-6 text-on-surface-variant">None or generic plugins</td>
+</tr>
+<tr class="bg-surface-container-low/20">
+<td class="p-6 font-semibold text-on-surface">Setup Time</td>
+<td class="p-6 text-primary font-bold">14 Days</td>
+<td class="p-6 text-on-surface-variant">6-12 Months</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- CTA: Start for free -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="editorial-gradient rounded-[2.5rem] p-12 md:p-24 text-center text-on-primary relative overflow-hidden shadow-2xl shadow-primary/30">
+<!-- Subtle pattern overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-headline text-4xl md:text-6xl font-black mb-8 leading-tight tracking-tighter">Ready to evolve your newsroom?</h2>
+<p class="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed font-medium">Join 500+ premium publications who have redefined their digital strategy with Editorial Intelligence.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<button class="bg-white text-primary px-10 py-5 rounded-2xl font-black text-xl hover:scale-105 active:scale-95 transition-all shadow-xl">
+                                Start for free
+                            </button>
+<button class="text-on-primary border-b-2 border-on-primary/30 py-2 font-bold text-lg hover:border-on-primary transition-all">
+                                Request a Demo
+                            </button>
+</div>
+<p class="mt-10 text-sm opacity-60 font-medium italic">No credit card required. Cancel anytime.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-100 bg-slate-50">
+<div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-1">
+<div class="text-xl font-black text-slate-900 mb-6 tracking-tighter">Editorial Intelligence</div>
+<p class="text-slate-500 font-['Inter'] text-sm leading-relaxed mb-6">Empowering editors with high-fidelity insights and seamless creative tools.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600">groups</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600">campaign</span>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Product</h5>
+<ul class="space-y-4 text-sm font-['Inter'] text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Features</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Integrations</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Enterprise</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Solutions</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Company</h5>
+<ul class="space-y-4 text-sm font-['Inter'] text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Newsroom</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-900 mb-6">Legal</h5>
+<ul class="space-y-4 text-sm font-['Inter'] text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 pb-12">
+<div class="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-400 font-['Inter']">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs font-bold text-slate-500 uppercase">All Systems Operational</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

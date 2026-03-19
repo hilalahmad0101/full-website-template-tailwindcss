@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Intelligence | Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "md": "0.75rem", "xl": "1.25rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Sidebar (Shared Component JSON Navigation Shell) -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-slate-50 dark:bg-slate-950 flex flex-col p-6 space-y-8 no-line bg-slate-100 dark:bg-slate-900 flat no-border">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary to-primary-dim flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<h1 class="text-lg font-bold text-slate-900 dark:text-white font-headline">Editorial Intelligence</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Premium SaaS</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Active Tab: Dashboard -->
+<a class="flex items-center gap-3 p-3 bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 shadow-sm rounded-xl font-headline transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl font-headline transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-sm font-semibold">Analytics</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl font-headline transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-sm font-semibold">Team</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-xl font-headline transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-semibold">Settings</span>
+</a>
+</nav>
+<div class="pt-6 border-t border-outline-variant/10 space-y-2">
+<div class="p-4 bg-primary-container/20 rounded-xl mb-4">
+<p class="text-xs font-bold text-on-primary-container mb-2">Upgrade Pro</p>
+<p class="text-[11px] text-on-surface-variant mb-3 leading-relaxed">Unlock advanced editorial AI insights and team collaboration tools.</p>
+<button class="w-full py-2 bg-primary text-white text-xs font-bold rounded-lg shadow-sm">Upgrade</button>
+</div>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 rounded-xl font-headline transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="text-sm font-semibold">Help Center</span>
+</a>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 rounded-xl font-headline transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-sm font-semibold">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ml-64 min-h-screen">
+<!-- TopBar (Shared Component JSON Execution) -->
+<header class="h-20 flex justify-between items-center px-8 w-full max-w-screen-2xl mx-auto sticky top-0 z-30 bg-white/70 backdrop-blur-xl tonal-shift bg-slate-50/50 shadow-[0_8px_32px_0_rgba(33,47,66,0.04)]">
+<div class="flex items-center gap-6 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border-none ring-1 ring-outline-variant/15 focus:ring-primary rounded-xl py-2.5 pl-11 pr-4 text-sm font-medium transition-all" placeholder="Search projects, documents..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl hover:bg-surface-container-high transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant/20 mx-2"></div>
+<div class="flex items-center gap-3 pl-2">
+<div class="text-right hidden sm:block">
+<p class="text-sm font-bold leading-tight">Alex Sterling</p>
+<p class="text-[11px] text-on-surface-variant font-medium">Chief Editor</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-high ring-2 ring-primary/10 p-0.5">
+<img alt="User profile" class="w-full h-full rounded-full object-cover" data-alt="Professional headshot of a smiling male editor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_fXdhhMWwusGOwYs9-GmrGsq5edwk2qazYomNgW_X1brKqKNR9HWBk7QePayTNKs2otJQXKEPzYzOwuDtvvMrG6spMZEiet0kw_O61GYaZ6hdZCh29dMOaPstzArcdf6MbmaTcR60cRkoleMwsmfsaAAhMTnQo2lAMkM-EtlbyiU1PZEEcRe7NFVk1U2zNb8LlG7uivmFGANemTHoJlSrmZSd5J9MLXqTN4lgBhQkAD9r1MKUfNHlqostdIeqhYh9bBM7T3tT_Os"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Dashboard Body -->
+<div class="p-8 max-w-screen-2xl mx-auto space-y-10">
+<!-- Page Header -->
+<div class="flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-black font-headline tracking-tighter text-on-surface">Zenith Overview</h2>
+<p class="text-on-surface-variant font-medium">Your editorial performance for the last 30 days.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-5 py-2.5 bg-primary-container text-on-primary-container font-bold rounded-lg hover:brightness-95 transition-all">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                        New Project
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest text-on-surface border border-outline-variant/15 font-bold rounded-lg hover:bg-surface-container-low transition-all">
+<span class="material-symbols-outlined text-[20px]">ios_share</span>
+                        Export Report
+                    </button>
+</div>
+</div>
+<!-- Metrics: 4 summary cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] border border-outline-variant/5">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">edit_square</span>
+</div>
+<span class="text-[11px] font-bold text-green-600 bg-green-50 px-2 py-1 rounded-full">+12.5%</span>
+</div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1">Total Edits</p>
+<p class="text-2xl font-black font-headline">24,892</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] border border-outline-variant/5">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<span class="text-[11px] font-bold text-green-600 bg-green-50 px-2 py-1 rounded-full">+0.8%</span>
+</div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1">Accuracy</p>
+<p class="text-2xl font-black font-headline">99.42%</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] border border-outline-variant/5">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<span class="text-[11px] font-bold text-indigo-600 bg-indigo-50 px-2 py-1 rounded-full">142h</span>
+</div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1">Time Saved</p>
+<p class="text-2xl font-black font-headline">584 hrs</p>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] border border-outline-variant/5">
+<div class="flex justify-between items-start mb-4">
+<div class="w-10 h-10 rounded-lg bg-orange-100 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined">person_celebrate</span>
+</div>
+<span class="text-[11px] font-bold text-orange-600 bg-orange-50 px-2 py-1 rounded-full">New Peaks</span>
+</div>
+<p class="text-xs font-semibold text-on-surface-variant uppercase tracking-wider mb-1">Active Users</p>
+<p class="text-2xl font-black font-headline">1,204</p>
+</div>
+</div>
+<!-- Bento Grid Main Content -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Main Chart (Asymmetric Span) -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-xl p-8 border border-outline-variant/5 shadow-[0_8px_32px_0_rgba(33,47,66,0.04)]">
+<div class="flex justify-between items-center mb-10">
+<div>
+<h3 class="text-xl font-bold font-headline">Content Volume over Time</h3>
+<p class="text-sm text-on-surface-variant">Editorial output trends across all departments</p>
+</div>
+<div class="flex bg-surface-container rounded-lg p-1">
+<button class="px-3 py-1 text-xs font-bold bg-white rounded shadow-sm">30 Days</button>
+<button class="px-3 py-1 text-xs font-bold text-on-surface-variant hover:text-on-surface transition-colors">90 Days</button>
+</div>
+</div>
+<div class="h-64 relative">
+<!-- Simplified SVG Chart Representation -->
+<svg class="w-full h-full overflow-visible" viewbox="0 0 800 200">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#4052b6" stop-opacity="0.1"></stop>
+<stop offset="100%" stop-color="#4052b6" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0,150 Q100,120 200,160 T400,100 T600,140 T800,40" fill="none" stroke="#4052b6" stroke-linecap="round" stroke-width="3"></path>
+<path d="M0,150 Q100,120 200,160 T400,100 T600,140 T800,40 V200 H0 Z" fill="url(#chartGradient)"></path>
+<circle cx="200" cy="160" fill="white" r="4" stroke="#4052b6" stroke-width="2"></circle>
+<circle cx="400" cy="100" fill="white" r="4" stroke="#4052b6" stroke-width="2"></circle>
+<circle cx="800" cy="40" fill="#4052b6" r="4"></circle>
+</svg>
+<div class="absolute bottom-0 w-full flex justify-between px-2 pt-4 text-[10px] font-bold text-on-surface-variant/60 tracking-tighter uppercase">
+<span>Week 1</span>
+<span>Week 2</span>
+<span>Week 3</span>
+<span>Week 4</span>
+</div>
+</div>
+</div>
+<!-- Activity Feed -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-low rounded-xl p-8 border border-outline-variant/5">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold font-headline">Recent Activity</h3>
+<button class="text-xs font-bold text-primary hover:underline">View All</button>
+</div>
+<div class="space-y-6">
+<!-- Activity Item 1 -->
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-white flex items-center justify-center border border-outline-variant/10 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">description</span>
+</div>
+<div>
+<p class="text-sm font-bold leading-tight">Project "Alpha-2" Updated</p>
+<p class="text-xs text-on-surface-variant mt-1">Sarah Jenkins merged 4 new sections into the main draft.</p>
+<p class="text-[10px] text-outline font-bold mt-1 uppercase">2 mins ago</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-white flex items-center justify-center border border-outline-variant/10 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: 'FILL' 1;">person_add</span>
+</div>
+<div>
+<p class="text-sm font-bold leading-tight">New Member Invited</p>
+<p class="text-xs text-on-surface-variant mt-1">Mark Thompson invited 3 editors from the Global Strategy team.</p>
+<p class="text-[10px] text-outline font-bold mt-1 uppercase">45 mins ago</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-white flex items-center justify-center border border-outline-variant/10 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-green-600" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="text-sm font-bold leading-tight">Report Finalized</p>
+<p class="text-xs text-on-surface-variant mt-1">Q3 Editorial Quality Audit has been signed off and archived.</p>
+<p class="text-[10px] text-outline font-bold mt-1 uppercase">3 hours ago</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Signature Component: Perspective Insight Card -->
+<div class="col-span-12 bg-surface-container-highest rounded-xl p-8 flex items-center justify-between border-l-[3px] border-tertiary">
+<div class="flex items-center gap-6">
+<div class="w-16 h-16 rounded-full bg-white flex items-center justify-center text-tertiary shadow-md">
+<span class="material-symbols-outlined text-4xl">psychology</span>
+</div>
+<div>
+<h4 class="text-xl font-bold font-headline text-on-surface">Intelligence Insight: Accuracy Trend</h4>
+<p class="text-on-surface-variant max-w-xl">Your team's editing accuracy has increased by 14% since implementing the automated style guide validation. Suggesting a 10% reduction in manual peer-review steps next month.</p>
+</div>
+</div>
+<button class="px-6 py-3 bg-white text-on-surface font-bold rounded-xl shadow-sm hover:translate-y-[-2px] transition-all">Apply Recommendation</button>
+</div>
+<!-- Quick Actions Grid -->
+<div class="col-span-12 grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+<button class="group flex flex-col items-start p-6 bg-surface-container-low rounded-xl border border-outline-variant/15 hover:bg-white hover:shadow-lg transition-all text-left">
+<div class="w-12 h-12 rounded-lg bg-indigo-100 flex items-center justify-center text-indigo-600 mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">group_add</span>
+</div>
+<h5 class="text-lg font-bold">Invite Team</h5>
+<p class="text-xs text-on-surface-variant mt-1">Add coworkers to your projects</p>
+</button>
+<button class="group flex flex-col items-start p-6 bg-surface-container-low rounded-xl border border-outline-variant/15 hover:bg-white hover:shadow-lg transition-all text-left">
+<div class="w-12 h-12 rounded-lg bg-indigo-100 flex items-center justify-center text-indigo-600 mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">auto_fix</span>
+</div>
+<h5 class="text-lg font-bold">New AI Draft</h5>
+<p class="text-xs text-on-surface-variant mt-1">Start with an intelligent outline</p>
+</button>
+<button class="group flex flex-col items-start p-6 bg-surface-container-low rounded-xl border border-outline-variant/15 hover:bg-white hover:shadow-lg transition-all text-left">
+<div class="w-12 h-12 rounded-lg bg-indigo-100 flex items-center justify-center text-indigo-600 mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">api</span>
+</div>
+<h5 class="text-lg font-bold">Integrations</h5>
+<p class="text-xs text-on-surface-variant mt-1">Connect your existing CMS tools</p>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer (Shared Component JSON) -->
+<footer class="w-full border-t border-slate-100 dark:border-slate-800 tonal-layering bg-slate-50 dark:bg-slate-950 mt-12">
+<div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2">
+<h1 class="text-xl font-black text-slate-900 dark:text-white font-headline tracking-tighter mb-4">Editorial Intelligence</h1>
+<p class="text-slate-500 dark:text-slate-400 max-w-sm font-['Inter'] text-sm">Empowering editorial teams with precision metrics and AI-driven workflow optimization. Built for the modern digital publisher.</p>
+</div>
+<div>
+<h6 class="text-slate-900 dark:text-white font-bold text-sm mb-4">Legal</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+<div>
+<h6 class="text-slate-900 dark:text-white font-bold text-sm mb-4">System</h6>
+<ul class="space-y-2">
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-600 transition-colors" href="#">API Docs</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 text-sm hover:text-indigo-600 transition-colors" href="#">Changelog</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-slate-200/50 dark:border-slate-800/50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-['Inter'] text-sm text-slate-500 dark:text-slate-400">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">mail</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">hub</span>
+</div>
+</div>
+</footer>
+</main>
+</body></html>

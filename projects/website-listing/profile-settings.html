@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings - Editorial Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "md": "0.75rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav-item .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6ff;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="text-on-surface bg-surface min-h-screen">
+<!-- SideNavBar Component (The Anchor) -->
+<aside class="h-screen w-64 fixed left-0 top-0 z-40 bg-slate-50 dark:bg-slate-950 flex flex-col p-6 space-y-8 font-['Plus_Jakarta_Sans'] text-sm font-semibold no-line bg-slate-100 dark:bg-slate-900 flat no-border">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-white shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<h2 class="text-lg font-bold text-slate-900 dark:text-white leading-tight">Editorial Intelligence</h2>
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Premium SaaS</p>
+</div>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:translate-x-1 transition-transform duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:translate-x-1 transition-transform duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span>Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 hover:translate-x-1 transition-transform duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Team</span>
+</a>
+<!-- Active State Logic Applied to Settings -->
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 shadow-sm rounded-xl active-nav-item" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+<div class="space-y-4 pt-4 border-t border-slate-200/50">
+<div class="p-4 bg-primary-container/20 rounded-xl">
+<p class="text-xs text-on-primary-container font-bold mb-2">Upgrade Pro</p>
+<p class="text-[11px] text-on-primary-container/70 mb-3">Unlock AI-powered editorial insights.</p>
+<button class="w-full py-2 bg-primary text-white text-xs rounded-lg font-bold hover:bg-primary-dim transition-colors">Upgrade</button>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-indigo-600 transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">help</span>
+<span>Help Center</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 dark:text-slate-400 hover:text-error transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">logout</span>
+<span>Logout</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen p-12">
+<div class="max-w-5xl mx-auto">
+<!-- Editorial Header -->
+<header class="mb-12">
+<h1 class="text-5xl font-extrabold text-on-surface tracking-tighter mb-4">Workspace Settings</h1>
+<p class="text-on-surface-variant max-w-2xl leading-relaxed">Manage your account preferences, security credentials, and platform notification triggers for the Editorial Intelligence engine.</p>
+</header>
+<!-- Profile Overview Card -->
+<section class="bg-surface-container-lowest rounded-lg p-8 mb-10 shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="relative">
+<img alt="User Profile" class="w-24 h-24 rounded-full object-cover border-4 border-surface-container-low" data-alt="Professional male portrait in modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa9IndyEAwVDzzMlHYaj5PI0zU12Ikk_fGcHNEZvSVPET5U0x0529VkxGz_FPL5g2IPX9UoNN8vLwIO2VFo9j1fQtxJEVJ71XELQ4spCNWRgLvjrL2RLz3uPvLywT9H1rVad0hd7VYW2U0_ZmTLQ_ZELRLc8XH2QDphSPLAfe1fmfIOD6hI6_TD_teJTWqb0LFvwalYlrNAf8SH_OrTzwP2Tcp6kEwPXFS6YdF9PwzVTZqH3G5Aq3d-kifemTOdjYQN2LwXz-Lrf0"/>
+<button class="absolute bottom-0 right-0 p-2 bg-primary text-white rounded-full shadow-lg hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</button>
+</div>
+<div>
+<h2 class="text-2xl font-bold text-on-surface tracking-tight">Alexander Sterling</h2>
+<p class="text-on-surface-variant font-medium">Chief Content Officer</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="px-2 py-1 bg-tertiary/10 text-tertiary text-[10px] font-bold rounded uppercase tracking-wider">Editor Pro</span>
+<span class="text-xs text-outline font-medium">Joined June 2023</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<button class="px-6 py-2.5 bg-primary text-on-primary rounded-lg font-bold shadow-md hover:bg-primary-dim transition-all text-sm">Save All Changes</button>
+<p class="text-[11px] text-outline italic">Last saved 4 minutes ago</p>
+</div>
+</section>
+<!-- Bento Layout Settings -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- General Settings (Form Focus) -->
+<div class="lg:col-span-2 space-y-8">
+<!-- General Information -->
+<div class="bg-surface-container-low rounded-lg p-8 border border-outline-variant/15">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">person</span>
+<h3 class="text-xl font-bold text-on-surface">General Information</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/20 rounded-md px-4 py-3 focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none text-sm text-on-surface" type="text" value="Alexander Sterling"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Email Address</label>
+<input class="w-full bg-surface-container-lowest border-outline-variant/20 rounded-md px-4 py-3 focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none text-sm text-on-surface" type="email" value="alexander.s@editorial.ai"/>
+</div>
+<div class="space-y-2 md:col-span-2">
+<label class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Professional Bio</label>
+<textarea class="w-full bg-surface-container-lowest border-outline-variant/20 rounded-md px-4 py-3 focus:border-primary focus:ring-4 focus:ring-primary/10 transition-all outline-none text-sm text-on-surface resize-none" rows="3">Strategizing narrative-driven AI content ecosystems for high-growth digital publications.</textarea>
+</div>
+</div>
+</div>
+<!-- Security (Password & 2FA) -->
+<div class="bg-surface-container-low rounded-lg p-8 border border-outline-variant/15">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">security</span>
+<h3 class="text-xl font-bold text-on-surface">Security &amp; Privacy</h3>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-md border border-outline-variant/10">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">lock_open</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Account Password</p>
+<p class="text-xs text-on-surface-variant">Last changed 3 months ago</p>
+</div>
+</div>
+<button class="text-xs font-bold text-primary hover:underline uppercase tracking-widest">Update</button>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-md border border-outline-variant/10">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/30 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">vibration</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Two-Factor Authentication</p>
+<p class="text-xs text-on-surface-variant">Secure your account with SMS or App</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-outline-variant rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Billing & Notifications -->
+<div class="space-y-8">
+<!-- Notification Preferences -->
+<div class="bg-surface-container rounded-lg p-8 border border-outline-variant/10">
+<h3 class="text-lg font-bold text-on-surface mb-6">Notification Hub</h3>
+<div class="space-y-5">
+<div class="flex items-start justify-between">
+<div class="pr-4">
+<p class="text-sm font-bold text-on-surface">Email Digests</p>
+<p class="text-[11px] text-on-surface-variant leading-tight">Weekly editorial performance summaries</p>
+</div>
+<div class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-outline-variant/40 rounded-full peer peer-checked:after:translate-x-[20px] after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+<div class="flex items-start justify-between">
+<div class="pr-4">
+<p class="text-sm font-bold text-on-surface">Collaboration</p>
+<p class="text-[11px] text-on-surface-variant leading-tight">Direct messages and team mentions</p>
+</div>
+<div class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-outline-variant/40 rounded-full peer peer-checked:after:translate-x-[20px] after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+<div class="flex items-start justify-between">
+<div class="pr-4">
+<p class="text-sm font-bold text-on-surface">AI Insights</p>
+<p class="text-[11px] text-on-surface-variant leading-tight">Real-time alerts for viral trends</p>
+</div>
+<div class="relative inline-flex items-center cursor-pointer shrink-0">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-outline-variant/40 rounded-full peer peer-checked:after:translate-x-[20px] after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Billing Summary (The Perspective Insight Card Style) -->
+<div class="bg-surface-container-highest rounded-lg p-6 border-l-4 border-tertiary relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-sm font-bold text-tertiary uppercase tracking-widest mb-4">Billing &amp; Plan</h3>
+<div class="mb-4">
+<p class="text-3xl font-black text-on-surface tracking-tighter">$149<span class="text-lg font-medium text-on-surface-variant">/mo</span></p>
+<p class="text-xs font-bold text-on-surface mt-1">Enterprise Curator Plan</p>
+</div>
+<div class="space-y-3 mb-6">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant">Next Invoice</span>
+<span class="font-bold">Oct 12, 2024</span>
+</div>
+<div class="w-full bg-surface-container-low h-1.5 rounded-full">
+<div class="bg-tertiary h-full rounded-full w-[65%]"></div>
+</div>
+<p class="text-[10px] text-on-surface-variant">6.5k / 10k AI Tokens consumed this month</p>
+</div>
+<button class="w-full py-2.5 bg-on-surface text-surface rounded-md text-xs font-bold hover:bg-slate-800 transition-colors">Manage Subscriptions</button>
+</div>
+<!-- Abstract texture/gradient background hint -->
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-tertiary/5 rounded-full blur-3xl"></div>
+</div>
+</div>
+</div>
+<!-- Danger Zone Section -->
+<section class="mt-12 p-8 border border-error/20 bg-error/5 rounded-lg flex items-center justify-between">
+<div>
+<h3 class="text-lg font-bold text-error">Danger Zone</h3>
+<p class="text-sm text-on-surface-variant">Permanently deactivate your account and wipe all editorial data.</p>
+</div>
+<button class="px-6 py-2 border-2 border-error text-error text-xs font-bold rounded-md hover:bg-error hover:text-white transition-all uppercase tracking-widest">Delete Account</button>
+</section>
+</div>
+</main>
+<!-- Footer Component (The Filter Applied: Low profile for settings) -->
+<footer class="ml-64 w-auto border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 tonal-layering bg-slate-50 dark:bg-slate-950 flat">
+<div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-8 font-['Inter'] text-sm text-slate-500 dark:text-slate-400">
+<div class="col-span-1 md:col-span-2">
+<h3 class="text-xl font-black text-slate-900 dark:text-white mb-4">Editorial Intelligence</h3>
+<p class="max-w-xs mb-6">Empowering global newsrooms with precision-guided editorial insights and AI-driven growth metrics.</p>
+<p class="opacity-80">© 2024 Editorial Intelligence. All rights reserved.</p>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-semibold mb-4">Resources</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors" href="#">Documentation</a></li>
+<li><a class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors" href="#">API Reference</a></li>
+<li><a class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors" href="#">Status</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-semibold mb-4">Legal</h4>
+<ul class="space-y-3">
+<li><a class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>

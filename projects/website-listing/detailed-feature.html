@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Advanced AI Automation - Editorial Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(20px);
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] h-20">
+<div class="flex justify-between items-center px-8 h-full w-full max-w-screen-2xl mx-auto font-['Plus_Jakarta_Sans'] antialiased tracking-tight">
+<div class="text-2xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600 py-1 transition-colors duration-200" href="#">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Resources</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Company</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center space-x-4">
+<span class="material-symbols-outlined text-slate-600 cursor-pointer">search</span>
+<span class="material-symbols-outlined text-slate-600 cursor-pointer">notifications</span>
+</div>
+<button class="text-slate-600 font-semibold hover:text-indigo-600 transition-colors">Login</button>
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary px-6 py-2.5 rounded-lg font-bold shadow-lg active:scale-95 transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-24 pb-32 px-8">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 mb-6 text-sm font-bold tracking-widest uppercase text-tertiary bg-tertiary-container/20 rounded-full">New Feature Alpha</span>
+<h1 class="font-headline text-6xl lg:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tighter mb-8">
+                        Advanced AI <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-tertiary">Automation.</span>
+</h1>
+<p class="text-xl text-on-surface-variant leading-relaxed max-w-xl mb-10">
+                        Move beyond simple scripts. Our neural engine orchestrates complex editorial workflows, from semantic research to multi-channel distribution, with zero manual oversight.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-dim text-on-primary px-8 py-4 rounded-lg font-bold text-lg shadow-xl hover:shadow-primary/20 transition-all">Request a Demo</button>
+<button class="bg-surface-container-lowest text-primary px-8 py-4 rounded-lg font-bold text-lg shadow-sm border border-outline-variant/15 transition-all">Watch Architecture</button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-primary/10 blur-[120px] rounded-full"></div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-2xl relative overflow-hidden group">
+<img alt="Advanced AI UI Preview" class="w-full h-[500px] object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Abstract visualization of neural networks and data flow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF0TQ0MzvUs7yF9qdpmnLf5_AUyOK9b3CwLvAIuI0clSQwvKXfgP6Y86BsBpbqTNoMXEAZ2rtBiQPAlQHCcdASVx9H9Hdwo5v1_3CwBhrLwBKMIlmjYEr2Y8rk92OYu2VHQy27cJhVJhf29xO56qnjhCt8h8Ni3T4GQ1H_4TM11LMiA4UWNjAe9OnMDi72nczATw_M4PLvgmWXueAO7hU2R_DcvRywMvfawQHusWmfkp4qAWG0bZ7IIc2VyG5G7snTpQwVctnd7BE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/60 to-transparent flex items-end p-8">
+<div class="text-white">
+<p class="text-sm font-bold opacity-80 mb-1 uppercase tracking-widest">Live Engine View</p>
+<p class="text-lg font-medium">Processing 1.2k semantic nodes/sec</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Case Study: The Proof -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="bg-surface-container-lowest rounded-[2rem] p-12 lg:p-20 shadow-sm border border-outline-variant/10 flex flex-col lg:flex-row gap-16 items-center">
+<div class="flex-1">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<h2 class="font-headline text-3xl font-bold text-on-surface">The Neural Shift</h2>
+</div>
+<blockquote class="text-3xl font-medium text-on-surface leading-tight mb-8 italic">
+                            "Editorial Intelligence's AI didn't just speed up our workflow; it fundamentally redesigned it. We've scaled our content output by 400% without adding a single headcount."
+                        </blockquote>
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-full bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a tech executive" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO1gl7gQFzi2ifgKfQfXI2coZBGsUPnbZwCpYRIcnBesjkrKwhlq7G_798uMv1PBg29Tr0QbTWl2pTQyzejRQHTm_jPQjkU55xEIW9HxVkIycScjrXq2M86lsdljRxNS5zCz4CrVOq35GcCeZ5v1rvImtnvKtIZ4jefq3iF815x9onc_WSpWp65Yn743jO4OXeQf6NVEyYYO7Sl3X9PthBzv1BlZ3XPHBvONXxUGcwXKDdFUZLzw1giXeNav1I1wY4AvrJas7rWos"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Marcus Thorne</p>
+<p class="text-sm text-on-surface-variant">CTO, Global Media Syndicate</p>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/3 grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-2xl">
+<p class="text-4xl font-black text-primary mb-1">4.2x</p>
+<p class="text-sm font-semibold text-on-surface-variant uppercase tracking-wider">ROI in 3 Months</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl">
+<p class="text-4xl font-black text-tertiary mb-1">92%</p>
+<p class="text-sm font-semibold text-on-surface-variant uppercase tracking-wider">Draft Accuracy</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl">
+<p class="text-4xl font-black text-on-surface mb-1">18k</p>
+<p class="text-sm font-semibold text-on-surface-variant uppercase tracking-wider">Hours Saved/yr</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border-l-2 border-tertiary">
+<p class="text-4xl font-black text-on-surface mb-1">Live</p>
+<p class="text-sm font-semibold text-on-surface-variant uppercase tracking-wider">Success Rate</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Deep Dive Sections: Asymmetric Layout -->
+<section class="py-32 px-8 max-w-7xl mx-auto space-y-48">
+<!-- Dive 1 -->
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="lg:w-1/2">
+<div class="w-16 h-2 bg-primary mb-8 rounded-full"></div>
+<h3 class="font-headline text-4xl font-bold text-on-surface mb-6">Autonomous Context Gathering</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                        The engine doesn't just search; it understands. Using advanced RAG (Retrieval-Augmented Generation), it pulls from your private data lakes, recent news cycles, and competitive intelligence to build a 360-degree context map before a single word is written.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface font-medium">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Real-time data lake integration
+                        </li>
+<li class="flex items-center gap-3 text-on-surface font-medium">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            Cross-platform sentiment analysis
+                        </li>
+</ul>
+</div>
+<div class="lg:w-1/2 bg-surface-container p-8 rounded-[2rem] rotate-2">
+<img alt="Data Map" class="rounded-xl shadow-lg w-full h-80 object-cover -rotate-2 hover:rotate-0 transition-transform duration-500" data-alt="Technical data visualization with nodes and connections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCoOub-ZQZd578-nOnoagbaYf20ENEm6zsD4PA6rAGH4ZcWXxlgSV20VdTU7Ez1qTEGFbZk8zM8_qWL_19T1S_I_pTZ5IkT-D8bAG3bFPOBcQe67NCzlCs8qp7vSoi33dndaL47LYnVy4MP4szJ7OyecXivRWR8mbSiBuqVRItQIaJjAYuX8uPq7HHPJt9N7Tm76OFWGF3AGO-AeBMPyKjG7sthiI1TBSsNiZUe_e4IjexKYqO8NLvSAif0QJ5QoY42kbBwwjsTsE"/>
+</div>
+</div>
+<!-- Dive 2 -->
+<div class="flex flex-col lg:flex-row-reverse gap-20 items-center">
+<div class="lg:w-1/2">
+<div class="w-16 h-2 bg-tertiary mb-8 rounded-full"></div>
+<h3 class="font-headline text-4xl font-bold text-on-surface mb-6">Multi-Agent Editorial Loop</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Our system spawns specialized AI agents: a Researcher, a Writer, an Editor, and a Fact-Checker. They collaborate in a recursive loop, challenging each other's outputs until the quality meets your brand's strict "Golden Standard."
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<p class="font-bold text-primary mb-2">Recursive Refinement</p>
+<p class="text-sm">Agents iteratively improve tone and accuracy over 12 stages.</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm">
+<p class="font-bold text-tertiary mb-2">Brand Guardrails</p>
+<p class="text-sm">Hard-coded style constraints ensure absolute brand voice consistency.</p>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 relative">
+<div class="aspect-square bg-gradient-to-tr from-surface-container-highest to-surface-container-low rounded-full absolute inset-0 blur-3xl opacity-50"></div>
+<img alt="Multi-Agent System" class="relative z-10 rounded-[2rem] shadow-2xl w-full" data-alt="Digital representation of multiple AI agents interacting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPASh2KLx7trFvWY62BWTPKM4xBr0gKTtnUSjKYUomqB3dJDJDxq6fpIqr5xdddAxBAirp52L3ZiOdp7lQ4O0I5Ysx1qvVIv9dGkA0t62GAz4wH62euf-4jAPzPutToBah-kHty6f_wMOCzpqDpuPlUTnIewW3Lnjr2XStX_5bVcPTowjS6CEQYU6xbu7c_iOjYNN2BQZjU4-MBQDDaa2095Sglb2kLr724baRgLJWM5tT_2xljfZi0fLu98sfFGNMR9eskETTiJQ"/>
+</div>
+</div>
+<!-- Dive 3: Perspective Insight Card -->
+<div class="bg-surface-container-highest p-1 lg:p-12 rounded-[2.5rem] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-white/10 to-transparent"></div>
+<div class="relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+<div class="p-8 lg:p-0">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-1 h-8 bg-tertiary"></div>
+<span class="text-tertiary font-bold tracking-widest uppercase text-xs">Perspective Insight</span>
+</div>
+<h3 class="font-headline text-4xl font-bold text-on-surface mb-6">Predictive Distribution Engine</h3>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                            Don't just publish; launch. Our AI predicts optimal distribution windows across 14+ channels simultaneously, adjusting headlines and meta-tags in real-time to maximize engagement for specific audience segments.
+                        </p>
+</div>
+<div class="bg-surface-container-lowest/40 backdrop-blur-md rounded-2xl p-2 shadow-inner">
+<img alt="Distribution Analytics" class="rounded-xl w-full h-96 object-cover" data-alt="Analytics dashboard showing global content distribution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBOfAKXpi3Aja_JATZNXU72vT3CftT0dIo0Lz1XTGJuR617Jq3oXZZ0GgUnVM2E6I2t2iXlV4OWpTI3uPtN-BS1-qCCfr9jFFvg-w7d1FtVROPOdigcjhwUWZEbwDDViSJ1RIXYoZx1Z19w6E7vQOEi_bATwuM-8elnFCoBROvAVxh_6rMOmr8L_itaVoKiHIZu2lD4uKurA1_eaf_-2AVYJQqOdMqlNGmspubSrc5Oi911NXhO2GYOoBG_RBC7LG5Rmg8p5tGf8g"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparison Table -->
+<section class="py-32 px-8 bg-surface">
+<div class="max-w-5xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-5xl font-extrabold text-on-surface tracking-tight mb-4">Automation Tiers</h2>
+<p class="text-on-surface-variant text-lg">Choose the depth of orchestration your team requires.</p>
+</div>
+<div class="overflow-hidden rounded-3xl bg-surface-container-low border border-outline-variant/10 shadow-sm">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container">
+<th class="p-8 font-headline text-xl font-bold text-on-surface">Automation Feature</th>
+<th class="p-8 font-headline text-xl font-bold text-primary">Pro Plan</th>
+<th class="p-8 font-headline text-xl font-bold text-tertiary">Enterprise</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr>
+<td class="p-8 font-semibold text-on-surface">Semantic Context Analysis</td>
+<td class="p-8 text-on-surface-variant">Standard (Web only)</td>
+<td class="p-8 text-on-surface-variant font-bold">Deep Data Lake Integration</td>
+</tr>
+<tr class="bg-surface-container-lowest/30">
+<td class="p-8 font-semibold text-on-surface">Agent Loop Cycles</td>
+<td class="p-8 text-on-surface-variant">Up to 3 agents</td>
+<td class="p-8 text-on-surface-variant font-bold">Unlimited multi-agent mesh</td>
+</tr>
+<tr>
+<td class="p-8 font-semibold text-on-surface">Custom Style Tuning</td>
+<td class="p-8 text-on-surface-variant">5 Brand Profiles</td>
+<td class="p-8 text-on-surface-variant font-bold">Unlimited + Neural Voice Cloning</td>
+</tr>
+<tr class="bg-surface-container-lowest/30">
+<td class="p-8 font-semibold text-on-surface">Distribution Channels</td>
+<td class="p-8 text-on-surface-variant">Social + CMS</td>
+<td class="p-8 text-on-surface-variant font-bold">Global Omnichannel + API</td>
+</tr>
+<tr>
+<td class="p-8 font-semibold text-on-surface">Support Level</td>
+<td class="p-8 text-on-surface-variant">Priority Email</td>
+<td class="p-8 text-on-surface-variant font-bold">24/7 Dedicated AI Architect</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="bg-inverse-surface rounded-[3rem] p-12 lg:p-24 text-center relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-10">
+<img class="w-full h-full object-cover" data-alt="Blue and purple space nebula background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDazLnLPDmAePGDHognThy27kxUyIWpTP5j0s4wa1RPn_Y9wsX33ESgtCx7cIY99PVia95Zb0WnokKVr-JCRxBSQf58Oy-teK1-gQrnygp5OGdVUQ5U2ygea-r6-nkfUcjm9ZsFI-Ly3lnjhZ1O5VenhPlH4OMhE9RDJV_VTCfveMhxPpOoXwh3IrjpbZRNNZdEXhGMAaf_fW0GWJIUhR9FQh804Gl5pENPtYCOByAHML_P_cc8Zn39fPcSaUqcT1gvGLKPG5enwb4"/>
+</div>
+<div class="relative z-10 max-w-3xl mx-auto">
+<h2 class="font-headline text-5xl lg:text-6xl font-extrabold text-white mb-8 tracking-tighter">Ready to automate your editorial intelligence?</h2>
+<p class="text-xl text-surface-variant mb-12 opacity-80 leading-relaxed">Join 500+ premium publishers using our Advanced AI to dominate their niche. Request a custom architectural walkthrough today.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-xl font-bold text-xl shadow-2xl hover:bg-primary-dim transition-all">Request a Live Demo</button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-5 rounded-xl font-bold text-xl hover:bg-white/20 transition-all">Contact Enterprise Sales</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-100 bg-slate-50">
+<div class="max-w-7xl mx-auto py-16 px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-6">
+<div class="text-xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</div>
+<p class="text-slate-500 font-['Inter'] text-sm leading-relaxed">Redefining editorial workflows through intentional AI and premium design principles.</p>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6">Solutions</h4>
+<ul class="space-y-4 font-['Inter'] text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">AI Automation</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Content Strategy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Distribution Mesh</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Enterprise Suite</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6">Company</h4>
+<ul class="space-y-4 font-['Inter'] text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Newsroom</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6">Legal</h4>
+<ul class="space-y-4 font-['Inter'] text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 pb-12">
+<div class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-500 font-['Inter']">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600 transition-colors">language</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

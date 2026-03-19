@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "inverse-primary": "#8596ff",
+                "error-container": "#f74b6d",
+                "on-primary": "#f3f1ff",
+                "on-surface": "#212f42",
+                "secondary-container": "#cbceff",
+                "on-primary-fixed-variant": "#001b86",
+                "error": "#b41340",
+                "secondary-dim": "#3d469f",
+                "on-surface-variant": "#4e5c71",
+                "tertiary": "#963777",
+                "error-dim": "#a70138",
+                "surface-tint": "#4052b6",
+                "tertiary-container": "#fe8ed3",
+                "surface-dim": "#bfd6f9",
+                "inverse-on-surface": "#8f9eb4",
+                "on-tertiary": "#ffeef4",
+                "outline": "#6a788d",
+                "surface": "#f4f6ff",
+                "surface-container-high": "#d3e4ff",
+                "secondary-fixed": "#cbceff",
+                "on-tertiary-fixed": "#3a002b",
+                "primary-fixed-dim": "#7a8cf3",
+                "on-secondary": "#f3f1ff",
+                "on-tertiary-container": "#63054b",
+                "tertiary-dim": "#872b6a",
+                "surface-bright": "#f4f6ff",
+                "on-primary-fixed": "#000000",
+                "primary": "#4052b6",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed": "#8899ff",
+                "on-secondary-fixed-variant": "#3e47a0",
+                "background": "#f4f6ff",
+                "on-error-container": "#510017",
+                "primary-container": "#8899ff",
+                "primary-dim": "#3346a9",
+                "tertiary-fixed": "#fe8ed3",
+                "secondary-fixed-dim": "#babfff",
+                "surface-container": "#dce9ff",
+                "on-error": "#ffefef",
+                "secondary": "#4953ac",
+                "on-secondary-container": "#343d96",
+                "surface-container-low": "#eaf1ff",
+                "on-tertiary-fixed-variant": "#6e1355",
+                "on-primary-container": "#00156e",
+                "on-secondary-fixed": "#1f2882",
+                "outline-variant": "#a0aec5",
+                "inverse-surface": "#010f20",
+                "on-background": "#212f42",
+                "tertiary-fixed-dim": "#ee81c5",
+                "surface-variant": "#c9deff",
+                "surface-container-highest": "#c9deff"
+              },
+              fontFamily: {
+                "headline": ["Plus Jakarta Sans"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] font-['Plus_Jakarta_Sans'] antialiased tracking-tight">
+<div class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Solutions</a>
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Resources</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200" href="#">Company</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden sm:flex items-center space-x-4">
+<button class="text-slate-600 font-semibold hover:text-indigo-500 transition-colors duration-200">Login</button>
+<button class="bg-indigo-600 text-white px-6 py-2.5 rounded-lg font-bold hover:scale-95 transition-transform duration-150">Get Started</button>
+</div>
+<div class="flex items-center space-x-3 text-slate-600">
+<span class="material-symbols-outlined cursor-pointer hover:text-indigo-500" data-icon="search">search</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-indigo-500" data-icon="notifications">notifications</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 text-center mb-16">
+<h1 class="text-6xl md:text-7xl font-extrabold text-on-surface tracking-tighter mb-6">
+                Plans for every <span class="bg-gradient-to-r from-primary to-tertiary bg-clip-text text-transparent">ambition.</span>
+</h1>
+<p class="text-on-surface-variant text-xl max-w-2xl mx-auto font-medium leading-relaxed mb-12">
+                Transparent pricing built for editorial teams who prioritize impact over overhead. Scale as your intelligence grows.
+            </p>
+<!-- Monthly/Yearly Toggle -->
+<div class="flex items-center justify-center space-x-4">
+<span class="text-sm font-semibold text-on-surface">Monthly</span>
+<div class="w-14 h-7 bg-surface-container-high rounded-full p-1 cursor-pointer flex items-center relative transition-colors">
+<div class="w-5 h-5 bg-primary rounded-full shadow-md transform translate-x-7"></div>
+</div>
+<div class="flex items-center space-x-2">
+<span class="text-sm font-semibold text-on-surface">Yearly</span>
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Save 20%</span>
+</div>
+</div>
+</section>
+<!-- Pricing Cards (Bento Grid Style) -->
+<section class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<!-- Starter -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border border-outline-variant/10 flex flex-col justify-between">
+<div>
+<span class="text-sm font-bold text-primary tracking-widest uppercase mb-4 block">Starter</span>
+<div class="mb-8">
+<span class="text-5xl font-black text-on-surface tracking-tighter">$29</span>
+<span class="text-on-surface-variant font-medium">/mo</span>
+</div>
+<ul class="space-y-5 mb-10">
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-primary mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Up to 3 Editor Seats
+                        </li>
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-primary mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Basic AI Assistance
+                        </li>
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-primary mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            10 Projects Per Month
+                        </li>
+<li class="flex items-center text-on-surface-variant/40 font-medium line-through">
+<span class="material-symbols-outlined mr-3 text-xl" data-icon="cancel">cancel</span>
+                            Advanced Analytics
+                        </li>
+</ul>
+</div>
+<button class="w-full py-4 bg-surface-container text-on-surface font-bold rounded-lg hover:bg-surface-container-high transition-colors">Choose Starter</button>
+</div>
+<!-- Pro (Perspective Insight Card Style) -->
+<div class="relative bg-surface-container-lowest p-10 rounded-xl shadow-xl border-l-4 border-tertiary flex flex-col justify-between transform scale-105 z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-tertiary text-white px-4 py-1 rounded-full text-xs font-bold tracking-widest uppercase shadow-lg">Most Popular</div>
+<div>
+<span class="text-sm font-bold text-tertiary tracking-widest uppercase mb-4 block">Professional</span>
+<div class="mb-8">
+<span class="text-5xl font-black text-on-surface tracking-tighter">$99</span>
+<span class="text-on-surface-variant font-medium">/mo</span>
+</div>
+<ul class="space-y-5 mb-10">
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-tertiary mr-3 text-xl" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                            Unlimited Editor Seats
+                        </li>
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-tertiary mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Advanced Neural Drafting
+                        </li>
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-tertiary mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Custom Workflows
+                        </li>
+<li class="flex items-center text-on-surface-variant font-medium">
+<span class="material-symbols-outlined text-tertiary mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Full Analytics Suite
+                        </li>
+</ul>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary to-primary-dim text-white font-bold rounded-lg shadow-lg hover:shadow-indigo-500/20 transition-all">Go Professional</button>
+</div>
+<!-- Enterprise -->
+<div class="bg-inverse-surface p-10 rounded-xl flex flex-col justify-between">
+<div class="text-on-primary">
+<span class="text-sm font-bold text-inverse-primary tracking-widest uppercase mb-4 block text-indigo-400">Enterprise</span>
+<div class="mb-8">
+<span class="text-5xl font-black text-white tracking-tighter">Custom</span>
+</div>
+<ul class="space-y-5 mb-10">
+<li class="flex items-center text-indigo-100/70 font-medium">
+<span class="material-symbols-outlined text-indigo-400 mr-3 text-xl" data-icon="verified_user">verified_user</span>
+                            SSO &amp; Enterprise Security
+                        </li>
+<li class="flex items-center text-indigo-100/70 font-medium">
+<span class="material-symbols-outlined text-indigo-400 mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Dedicated Account Lead
+                        </li>
+<li class="flex items-center text-indigo-100/70 font-medium">
+<span class="material-symbols-outlined text-indigo-400 mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            SLA Guarantees
+                        </li>
+<li class="flex items-center text-indigo-100/70 font-medium">
+<span class="material-symbols-outlined text-indigo-400 mr-3 text-xl" data-icon="check_circle">check_circle</span>
+                            Custom AI Training
+                        </li>
+</ul>
+</div>
+<button class="w-full py-4 bg-white text-on-surface font-bold rounded-lg hover:bg-slate-100 transition-colors">Contact Sales</button>
+</div>
+</section>
+<!-- Trust Badges -->
+<section class="max-w-4xl mx-auto px-8 mb-24">
+<div class="bg-surface-container-low py-8 px-12 rounded-2xl flex flex-wrap justify-center items-center gap-12 opacity-60 grayscale hover:grayscale-0 transition-all">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-3xl" data-icon="security">security</span>
+<span class="font-bold tracking-tight">SOC2 COMPLIANT</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-3xl" data-icon="credit_card">credit_card</span>
+<span class="font-bold tracking-tight">SECURE PAYMENTS</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-3xl" data-icon="encrypted">encrypted</span>
+<span class="font-bold tracking-tight">AES-256 DATA</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-3xl" data-icon="language">language</span>
+<span class="font-bold tracking-tight">GDPR READY</span>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="max-w-3xl mx-auto px-8 mb-24">
+<h2 class="text-3xl font-extrabold text-on-surface text-center mb-12">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<div class="p-6 bg-surface-container-lowest rounded-xl border border-outline-variant/10">
+<h3 class="font-bold text-lg mb-2 flex justify-between items-center">
+                        Can I switch plans later?
+                        <span class="material-symbols-outlined text-primary" data-icon="add">add</span>
+</h3>
+<p class="text-on-surface-variant font-medium">Absolutely. You can upgrade or downgrade your plan at any time. Changes are reflected instantly and prorated on your next billing cycle.</p>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-xl border border-outline-variant/10">
+<h3 class="font-bold text-lg mb-2 flex justify-between items-center">
+                        Is there a free trial available?
+                        <span class="material-symbols-outlined text-primary" data-icon="add">add</span>
+</h3>
+</div>
+<div class="p-6 bg-surface-container-lowest rounded-xl border border-outline-variant/10">
+<h3 class="font-bold text-lg mb-2 flex justify-between items-center">
+                        How does "per seat" billing work?
+                        <span class="material-symbols-outlined text-primary" data-icon="add">add</span>
+</h3>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="max-w-7xl mx-auto px-8">
+<div class="bg-primary-container/30 rounded-3xl p-16 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-tertiary-container/20 blur-3xl rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="relative z-10">
+<h2 class="text-4xl font-black text-on-surface tracking-tighter mb-6">Need a custom editorial engine?</h2>
+<p class="text-on-surface-variant text-lg mb-10 max-w-xl mx-auto font-medium">For newsrooms and global agencies requiring bespoke integrations and localized intelligence models.</p>
+<div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+<button class="bg-on-surface text-white px-8 py-4 rounded-xl font-bold hover:scale-105 transition-transform">Talk to Enterprise Team</button>
+<button class="bg-white text-on-surface px-8 py-4 rounded-xl font-bold hover:bg-slate-50 transition-colors">View All Features</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-100 bg-slate-50 py-12 px-8">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-6">
+<div class="text-xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</div>
+<p class="text-slate-500 font-['Inter'] text-sm leading-relaxed">Defining the next generation of curated digital content and authoritative editorial workflows.</p>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6 uppercase text-xs tracking-widest">Product</h4>
+<ul class="space-y-4 text-slate-500 text-sm font-medium">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Features</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Pricing</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Changelog</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6 uppercase text-xs tracking-widest">Legal</h4>
+<ul class="space-y-4 text-slate-500 text-sm font-medium">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-6 uppercase text-xs tracking-widest">Status</h4>
+<div class="flex items-center space-x-2 text-sm text-green-600 font-bold">
+<span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+<span>All Systems Operational</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-200/50 flex flex-col md:flex-row justify-between items-center text-slate-500 text-xs font-semibold">
+<p>© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-indigo-600" href="#">Twitter</a>
+<a class="hover:text-indigo-600" href="#">LinkedIn</a>
+<a class="hover:text-indigo-600" href="#">GitHub</a>
+</div>
+</div>
+</footer>
+</body></html>

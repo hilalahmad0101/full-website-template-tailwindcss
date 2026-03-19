@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Editorial Intelligence | Insights &amp; Updates</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#8596ff",
+              "error-container": "#f74b6d",
+              "on-primary": "#f3f1ff",
+              "on-surface": "#212f42",
+              "secondary-container": "#cbceff",
+              "on-primary-fixed-variant": "#001b86",
+              "error": "#b41340",
+              "secondary-dim": "#3d469f",
+              "on-surface-variant": "#4e5c71",
+              "tertiary": "#963777",
+              "error-dim": "#a70138",
+              "surface-tint": "#4052b6",
+              "tertiary-container": "#fe8ed3",
+              "surface-dim": "#bfd6f9",
+              "inverse-on-surface": "#8f9eb4",
+              "on-tertiary": "#ffeef4",
+              "outline": "#6a788d",
+              "surface": "#f4f6ff",
+              "surface-container-high": "#d3e4ff",
+              "secondary-fixed": "#cbceff",
+              "on-tertiary-fixed": "#3a002b",
+              "primary-fixed-dim": "#7a8cf3",
+              "on-secondary": "#f3f1ff",
+              "on-tertiary-container": "#63054b",
+              "tertiary-dim": "#872b6a",
+              "surface-bright": "#f4f6ff",
+              "on-primary-fixed": "#000000",
+              "primary": "#4052b6",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#8899ff",
+              "on-secondary-fixed-variant": "#3e47a0",
+              "background": "#f4f6ff",
+              "on-error-container": "#510017",
+              "primary-container": "#8899ff",
+              "primary-dim": "#3346a9",
+              "tertiary-fixed": "#fe8ed3",
+              "secondary-fixed-dim": "#babfff",
+              "surface-container": "#dce9ff",
+              "on-error": "#ffefef",
+              "secondary": "#4953ac",
+              "on-secondary-container": "#343d96",
+              "surface-container-low": "#eaf1ff",
+              "on-tertiary-fixed-variant": "#6e1355",
+              "on-primary-container": "#00156e",
+              "on-secondary-fixed": "#1f2882",
+              "outline-variant": "#a0aec5",
+              "inverse-surface": "#010f20",
+              "on-background": "#212f42",
+              "tertiary-fixed-dim": "#ee81c5",
+              "surface-variant": "#c9deff",
+              "surface-container-highest": "#c9deff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .no-line { border: none !important; }
+      .tonal-shift { transition: background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface-variant antialiased">
+<!-- TopNavBar Component -->
+<header class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0_8px_32px_0_rgba(33,47,66,0.04)] font-['Plus_Jakarta_Sans'] antialiased tracking-tight">
+<nav class="flex justify-between items-center px-8 h-20 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<span class="text-2xl font-black text-slate-900 tracking-tighter">Editorial Intelligence</span>
+<div class="hidden md:flex gap-8">
+<a class="text-indigo-600 font-bold border-b-2 border-indigo-600 py-1" href="#">Resources</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200 py-1" href="#">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200 py-1" href="#">Pricing</a>
+<a class="text-slate-600 font-medium hover:text-indigo-500 transition-colors duration-200 py-1" href="#">Company</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-slate-600">
+<span class="material-symbols-outlined cursor-pointer hover:text-indigo-600" data-icon="search">search</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-indigo-600" data-icon="notifications">notifications</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-5 py-2 text-slate-600 font-semibold hover:text-indigo-600 transition-colors">Login</button>
+<button class="px-6 py-2.5 bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-lg font-bold shadow-md active:scale-95 transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section: Featured Article -->
+<section class="relative w-full px-8 py-16 md:py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-screen-2xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 space-y-8 z-10">
+<div class="inline-flex items-center px-3 py-1 bg-tertiary-container/20 text-tertiary rounded-full text-xs font-bold tracking-widest uppercase">
+                        Featured Insight
+                    </div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface tracking-tighter leading-[1.05]">
+                        The Future of AI in Modern <span class="text-primary italic">Journalism</span>.
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">
+                        Explore how generative models are reshaping newsroom workflows and the ethical considerations that come with automated editorial assistance.
+                    </p>
+<div class="flex items-center gap-6 pt-4">
+<img alt="Author" class="w-12 h-12 rounded-full ring-2 ring-white" data-alt="Portrait of a male journalist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHq7F2cVjFH7V3oMomAHWOILaEhqWttpSA5NdVAKd2CcWup6YXFytYf6iVLBGx451xpcDWPg8neF-eGUIjxixlgM-FYdDoTdz8_YJi_R_agGUhDYVHyKs3Srudb-OaBXMwkZiE92B9a1sryRMi9t0KJlGt8SryA4rg4CbcRydhfmLolzgJCu9FAcyOyWLWaZuRsrkgzKCz6ed6xS0J4fEvj3DIO-KRavlVeaqI-z4vpLkV5O4WH7cM1WOv59lVqn7As9gN0k1yoCM"/>
+<div>
+<p class="font-bold text-on-surface">Julian Thorne</p>
+<p class="text-sm">Chief Strategist • 12 min read</p>
+</div>
+</div>
+<button class="group flex items-center gap-2 font-headline font-bold text-primary group-hover:gap-4 transition-all">
+                        Read Featured Article 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="flex-1 w-full relative">
+<div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
+<img alt="Hero Image" class="w-full h-full object-cover" data-alt="Aerial view of a modern open office workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyn-tKfuGtG1I3hfxaYMtbVapPBQsWGZUP28C1o6FNvrxdEnRVLoXHxAUiUwxCHJ3xCvupwA0wkvz15sdtC_HLYZGVqq1XWir3ZQFd90oGzAXTmxG5EzVB2Ijs_oEvotD3R-acb7MGZ0S_0BnXyOjMvGsTge02l9-dBAWoHqBF7sO7R5DgNbMAn_xaJVn3ykOZurzzICLEJFgwIcdpQonJDbzOQZhRnLJnqz3S-qtHuM3IS4D_z-1yaQmQfZEluqOe2HHl3RoQlxg"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+</div>
+<!-- Perspective Insight Accent -->
+<div class="absolute -bottom-8 -left-8 bg-surface-container-highest p-8 rounded-2xl shadow-xl max-w-xs hidden md:block border-l-4 border-tertiary">
+<p class="font-headline font-bold text-on-surface mb-2">Editor's Note</p>
+<p class="text-sm text-on-surface-variant italic">"This shift represents the most significant change in media since the printing press."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Filters Section -->
+<section class="py-12 bg-surface">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-8 border-b border-outline-variant/10 pb-12">
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 bg-primary text-on-primary rounded-full font-semibold text-sm transition-all">All Articles</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high rounded-full font-semibold text-sm transition-all shadow-sm">Product Updates</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high rounded-full font-semibold text-sm transition-all shadow-sm">Industry News</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high rounded-full font-semibold text-sm transition-all shadow-sm">Tutorials</button>
+<button class="px-6 py-2 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-high rounded-full font-semibold text-sm transition-all shadow-sm">Interviews</button>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="text-sm font-medium">Sort by:</span>
+<div class="flex items-center gap-1 cursor-pointer font-bold text-on-surface">
+                            Latest <span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Blog Grid -->
+<section class="py-12 pb-24 bg-surface">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Blog Card 1 -->
+<article class="group cursor-pointer">
+<div class="relative h-64 mb-6 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Article Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up of a typewriter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFByy5v619oPYn9gGuUMHYi2Rbbt528fLEs08ZmU0jHNp4yXcyECU5Du2MvFFdyo8ucjK9qSk3D8sCxkrC5ROgHp7quODtQIE4GS7ZMyWn2N_wJtsy0Qzqb6_NIGi7ZtGXYlk9bJaLqn8IB9Me8bpsxaYvbfn__KCSs6UARO5RnAs1ZhPDM2VVuflNv8wO119uTN5E8iGvlHEQVW3dQ8ojDaGsreS0cKsPk26ygOrPs3h_wDKMRPvWVJt39-a8ptuhTb618w2Bxjo"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-primary">TUTORIAL</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-tight">Mastering Collaborative Content Workflows</h3>
+<p class="text-on-surface-variant line-clamp-2 mb-6 text-sm leading-relaxed">How team synchronization improves editorial quality and reduces production lead times by 40%.</p>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-8 h-8 rounded-full" data-alt="Portrait of a female editor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0A5AbtGrSA2H_skxriMRoGgxXJCvl5YMxicjf1-3_qwgsYZvXkqPuplu35tHaD42SjmpBADEsq6cfdYTmCkSUsU88kbsMz93qMgpzuAPzcZf_LTxFHX2IH9NbAqa07yjDvql4ej4wihJ7-QybXFosEv_WzEdSew5bfBH0djAzV0hkZf0Cx7pPwh_lOxJHjlHZOQleLDnBnCMc9beBgvpNYtTnqyNqf05u_wuurtR76eqmXek1U4hECC7D4aEsmGDmIkz4F-h6yHM"/>
+<span class="text-xs font-bold text-on-surface">Elena Vance</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">8 min read</span>
+</div>
+</article>
+<!-- Blog Card 2 -->
+<article class="group cursor-pointer">
+<div class="relative h-64 mb-6 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Article Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern abstract data visualization graphic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyyyjRDkOVpJ2LqfQDTQsItJ2-R5yQpRdecOWoonlR7fcT_Z-UeYRVHX3L1ZXDmvL1GGoYWZoMpXaOgjwvmhpVaBLd-ekWf70lx5WRscorYjZiXQ4RW3YPE_No49QE9m5w22YivwEkKJaMavSPegiF7hC7_9C7K0PDUPjYRN2KcYfSndxUMQSoLcg0aYD6A04vqVIoAB7Z54pQ0eizlID3KxnhCt8J-50xcin2Unm5CfMNVdqBSZVonzMxNjwN0meYfhoTe3_IBYA"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-tertiary">INDUSTRY NEWS</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-tight">The 2024 Digital Media Landscape Report</h3>
+<p class="text-on-surface-variant line-clamp-2 mb-6 text-sm leading-relaxed">Our annual deep dive into subscription metrics, reader retention strategies, and ad revenue trends.</p>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-8 h-8 rounded-full" data-alt="Portrait of a male analyst" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCApiscgy6w9OvdapT4FKeoYSvf0irlZbtgZ-tv40i0KgU33KTjIE1Gtt5XUPrnrVAM4PAwuwA0tAIK6fNA0pyeclPJMIqiAEZgP7qwqxhLQ1vnhMNxEqSdNTwRKrVkRa0cMuj2P6vjIxm5XhluouR7lUciDrMs2XouHEMCaW22fWLWPkbzZiNPZuTLJwycoFhVhoI-Kf-gchUwWbGHEk0l7t9v5_uP4gw6zTo1X7ZZ4FoutHd5Ds-vHsRf8fhsAbyu78osD3Xgkh0"/>
+<span class="text-xs font-bold text-on-surface">Markus Aurel</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">15 min read</span>
+</div>
+</article>
+<!-- Blog Card 3 -->
+<article class="group cursor-pointer">
+<div class="relative h-64 mb-6 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Article Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="MacBook showing dashboard analytics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBakMUUbAeCWpLZjo-VLM2xVJMZnCpcCG-3vj83mJOSJe2Zeesj6Q_KaDGNvwujCrW0Te3-rcO4sOiW3JkUTvS4CjsEd2db_E1Um4tLob0P7kTj2njm5jPWUOdJgMbqwIBhVQcmeNjdJah5NzB2-Ln6DtQ22QDMjNo8ZlX9TzX-RC8EaNCH_TMwdoA_YeiI8_-XDNAjIMct_wZig0c-61hKoaQyINpJZNAwQc41-6YyAa6aAQGoHIhBLXXkfV5jyN6lOXrCCzDzBz0"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-secondary">PRODUCT UPDATES</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-tight">Introducing: Dynamic Audience Segments</h3>
+<p class="text-on-surface-variant line-clamp-2 mb-6 text-sm leading-relaxed">Unveiling our newest feature that allows editors to target content based on real-time behavior.</p>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-8 h-8 rounded-full" data-alt="Portrait of a male developer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwLX6XXYD3zubgmrfMeiEkaRvLoAFTZrsE5S6Xn3XbY0kKp6Zv4nJ3HoJVHp6NBj9z2IqTS_pqRSPBbJf2hlgR5uhJfgTUq5n5RWpMqJE8SKrj-5vn-Zc86TYM7kel2F3_vEPimjqj56bWUifCYXDZ_-9Ja5Mhf-U5IAuRBzFB4ot1EMeAu3QTkgQ41o2UNH8cJZQ3y-IS0Nz8F85He52wiv6NjFfqtTx3pABLfsStU9lhTRXe4nBUkuQZfw9uEitWnTnSqWFXPjI"/>
+<span class="text-xs font-bold text-on-surface">David Chen</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">5 min read</span>
+</div>
+</article>
+<!-- Blog Card 4 -->
+<article class="group cursor-pointer">
+<div class="relative h-64 mb-6 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Article Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Coffee and notebook on desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB94b2EoPCmCXlE1v0cYmMNe2D7T_lkyxz8Dt9b2CcOku9ivEO4Jh5Rnk4k0BdJGtA5axjOg1PoIxofoGkHCkgxN7qcx6eNhluQ2DlRMglysTTEW8P0yknPcUpSF1SWHDvIXo0ZUl152IjneKQiORHhYFrvcaHC3CK0LdBpwCegP2ffLxGeQmMABF17ciU-RTsj3RUgjVpViXdfnxz0CHASAKYoyFVqb4-KcX4XEJ_WjWmtiAsy7r7cWbRgTe0f14u1CPyQbg13JcY"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-tertiary">CASE STUDY</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-tight">How "The Daily Voice" Scaled to 1M Subscribers</h3>
+<p class="text-on-surface-variant line-clamp-2 mb-6 text-sm leading-relaxed">A detailed breakdown of the growth engine used by one of the fastest growing digital publications.</p>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-8 h-8 rounded-full" data-alt="Portrait of a female journalist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYEIa228dMWe59bsa9wa2StDgxzNW24pJWpKTD69zLgKtvGVWIJb-YculBOTwjwxXseNYVDPeyJWQStaqaNOmVlNsPqHOrVFXPtqO2VD9BVo9_5_tbSjaLlS2_GlSTNkKBFR0zclpp19VwuSHh1Ftom0cYyIKXUSM5UEw2fdKMGFHezrsSbkbWn0L6w930QwL5QJ-BwKMMsesQbguWzzwaOyLzqjfvMUA4uC_PV7pxayI-m2jqQVCi7qrrXP0kwOQNzAbwJbFnOOc"/>
+<span class="text-xs font-bold text-on-surface">Sarah Jenkins</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">22 min read</span>
+</div>
+</article>
+<!-- Blog Card 5 -->
+<article class="group cursor-pointer">
+<div class="relative h-64 mb-6 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Article Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Group of people in meeting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsb4b4NymCl8kjD5tJ-1xE26-KlH67hmn86-t3iNKWnlvRCJ7NZh3zYzLOOOFU-PsR4IkettKLi5rDWCbaa5zwpg7S8xbo5lHtJ4bdIDTaT5FZTmUJORBJenUoN2tdg3VKa0xE5hQQ2joVmFHmfnYT12bSNTRb9oWIgMIVpD2vxncUV1LgNtWhlWhCJiilyhCHDn8-ctuRnLZbw0fbsf51e17V50OZRNzrDLGyFnvliwwA8Pywv1i8pqHopeIADvQY2v4Ivb22X-U"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-primary">TUTORIAL</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-tight">Effective Remote Brainstorming Sessions</h3>
+<p class="text-on-surface-variant line-clamp-2 mb-6 text-sm leading-relaxed">Tools and techniques for maintaining creative momentum when your newsroom is distributed.</p>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-8 h-8 rounded-full" data-alt="Portrait of a male manager" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGp6wIp8NAGIheNs9COZhEDtNoP7QRD89mo3KuwtXahfQYQpJQk7Zm5VQ59If8Ev7FE4Q9C10gE7uHjPGJRcgSLpIJ0bzwOy08AjYuVt9U5VQfRde82Q6zh7zjtMShWmgOAjgPbx7DgsyPhyLFaZKbP9kAAtcFhiCqsBZYdPHActbC6V672E0vUz-r7R8yxSuZPAaWZln_s1dHrtIodtGgt37ZePgF5OwHMMFa0PQ1uPsGazkLU3trVhxHc4PIUQ_kx1PICEIkuE8"/>
+<span class="text-xs font-bold text-on-surface">Liam Foster</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">10 min read</span>
+</div>
+</article>
+<!-- Blog Card 6 -->
+<article class="group cursor-pointer">
+<div class="relative h-64 mb-6 rounded-2xl overflow-hidden bg-surface-container">
+<img alt="Article Thumbnail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Blue digital globe network" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWZdQvAJI78ZEgkul68e4bFEKoTINcw74lCQWWjvQdfSKG4Np2DMDC2LeV8tRjr2e8Lwplz8bfqJ3BqkNCfUrEFzaKqAEVK9VKi8xVVVbvrtpSpONhn8v-feMJv7D80Fu00Eo_wGwpc4Hi51mrKSr7_zHO5Xh16BDG9PQwKP0s6QiTvaEEHm6xshD-PB9IkYq8nURQJ4pnUScx8CAdilGMmSiXfk2JTCIWIUMTBQKNy8C5Imxj1YkAZvjLEjGhdB-JVOWGQ7Vebis"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-lg text-xs font-bold text-tertiary">INDUSTRY NEWS</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors leading-tight">Ethics of Algorithmic Curation in Media</h3>
+<p class="text-on-surface-variant line-clamp-2 mb-6 text-sm leading-relaxed">Balancing personalization with journalistic integrity and the "filter bubble" effect.</p>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/10">
+<div class="flex items-center gap-3">
+<img alt="Author" class="w-8 h-8 rounded-full" data-alt="Portrait of a female researcher" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvU2MSes-CSA_rSfNl4EfQibgRJqbZ8WpXtBxt25WvNX1iCk9dCnN015Wlvm_huh96urlhWhmtamBzXbgxWL7b7WBN5BMByr9Z5XLLFMWlRWMjNazeczmVdzS39hutxZjem6AXVLWFgM5sIvrO5Cibx--o6Lx4miM28ESHyfhjDvZTXWNBESSsCUzz9Q7CvHDxPnJpxp-tPm63UT9VZfd21pRKEbMBIgBZtiqa7ZIW8c00VgHJjXhBlz29C9iic7JoS2slmX-6DQM"/>
+<span class="text-xs font-bold text-on-surface">Dr. Linda Wu</span>
+</div>
+<span class="text-xs text-on-surface-variant font-medium">18 min read</span>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex justify-center">
+<button class="px-10 py-4 bg-surface-container-lowest border border-outline-variant/20 rounded-full font-headline font-bold text-on-surface hover:bg-surface-container-low transition-all shadow-sm active:scale-95 flex items-center gap-2">
+                        Load More Articles
+                        <span class="material-symbols-outlined" data-icon="sync">sync</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-24 bg-inverse-surface text-on-primary">
+<div class="max-w-screen-xl mx-auto px-8">
+<div class="bg-primary/10 rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+<!-- Decorative Gradient -->
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/20 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-tertiary/20 blur-[120px] rounded-full"></div>
+<div class="relative z-10 max-w-3xl mx-auto space-y-8">
+<h2 class="font-headline text-4xl md:text-5xl font-black tracking-tight leading-none">Stay ahead of the <span class="text-primary-fixed">editorial curve</span>.</h2>
+<p class="text-lg md:text-xl text-inverse-on-surface leading-relaxed">
+                            Join 50,000+ publishers receiving our weekly brief on the future of media, tech, and intelligence.
+                        </p>
+<form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-1 bg-white/5 border border-white/10 rounded-xl px-6 py-4 text-white focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all placeholder:text-white/30" placeholder="Enter your email" type="email"/>
+<button class="bg-primary-fixed text-on-primary-fixed px-8 py-4 rounded-xl font-bold hover:bg-primary-fixed-dim transition-all shadow-lg active:scale-95" type="submit">Subscribe</button>
+</form>
+<p class="text-xs text-inverse-on-surface/60">No spam. Ever. Unsubscribe at any time.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full border-t border-slate-100 bg-white">
+<div class="max-w-7xl mx-auto py-12 px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2 space-y-4">
+<span class="text-xl font-black text-slate-900">Editorial Intelligence</span>
+<p class="text-sm text-slate-500 max-w-xs leading-relaxed">Empowering modern publishers with high-fidelity insights and enterprise-grade tools for a new era of digital journalism.</p>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-4">Product</h4>
+<ul class="space-y-2 text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Solutions</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Pricing</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Security</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Status</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 mb-4">Company</h4>
+<ul class="space-y-2 text-sm text-slate-500">
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Contact</a></li>
+<li><a class="hover:text-indigo-600 transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-50 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-500">© 2024 Editorial Intelligence. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600" data-icon="public">public</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-indigo-600" data-icon="alternate_email">alternate_email</span>
+</div>
+</div>
+</footer>
+</body></html>
